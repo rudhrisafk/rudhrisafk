@@ -1,52 +1,50 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:101D3A,100:00E5FF&height=190&section=header&text=RUDHR%20AHUJA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEERING%20THE%20UNSEEN&descAlignY=60&descSize=14" width="100%" />
 
 # `> SYSTEM.INITIALIZE()`
 
-### AR/VR Developer | Creative Technologist | AI Explorer
+### AR/VR Developer | Game & 3D Technology | Creative Technologist
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rudhrisafk)
-
 
 </div>
 
 ---
 
 ```text
-┌───────────────────────────────────────────────┐
-│             DEVELOPER PROFILE                 │
-├───────────────────────────────────────────────┤
-│  NAME       : RUDHR AHUJA                     │
-│  ROLE       : CREATIVE TECHNOLOGIST           │
-│  INTEREST   : AR / VR / AI / GAME DEVELOPMENT │
-│  STATUS     : BUILDING THE FUTURE             │
-│  MINDSET    : CREATE > CONSUME                │
-└───────────────────────────────────────────────┘
+┌───────────────────────────────────────────────────┐
+│                 DEVELOPER PROFILE                  │
+├───────────────────────────────────────────────────┤
+│  NAME       : RUDHR AHUJA                          │
+│  ROLE       : CREATIVE TECHNOLOGIST                │
+│  FOCUS      : AR / VR / XR / GAME DEVELOPMENT      │
+│  EXPLORING  : AI / 3D / IMMERSIVE EXPERIENCES       │
+│  MINDSET    : CREATE > CONSUME                     │
+└───────────────────────────────────────────────────┘
 ```
 
 ## `01 // ABOUT ME`
 
-I'm a developer and technology enthusiast interested in building immersive experiences and solving real-world problems through technology.
+I'm a developer and technology enthusiast interested in building immersive experiences, interactive worlds and practical software solutions.
 
-My interests revolve around:
+My work and interests bring together:
 
-- Virtual Reality and Augmented Reality.
-- Game Development and Interactive 3D Experiences.
-- Artificial Intelligence and emerging technologies.
-- Creative coding and experimental projects.
-- Technology with meaningful real-world applications.
+- Virtual, Augmented and Mixed Reality.
+- Game development, 3D creation and real-time graphics.
+- Mobile and software development.
+- AI-assisted workflows and emerging technologies.
+- Creative direction, community building and collaboration.
 
-I enjoy exploring ideas that combine creativity, engineering and innovation.
+I enjoy turning ambitious ideas into experiments, prototypes and useful products.
 
 ## `02 // CURRENT MISSIONS`
 
 | Project | Mission |
 |---|---|
-| NEUROPLAY | VR-based neurorehabilitation experience |
-| Nangal Seva | Hyperlocal community service platform |
-| Experimental Lab | Exploring AI, AR/VR and interactive technologies |
+| **NEUROPLAY** | VR-based neurorehabilitation experience exploring immersive motor-recovery interactions. |
+| **Nangal Seva** | Hyperlocal community-service platform connecting people, workers and local authorities. |
+| **Experimental Lab** | Exploring AI, AR/VR, game systems and interactive technologies. |
 
 ## `03 // EXPERIENCE & LEADERSHIP`
 
@@ -54,26 +52,92 @@ I enjoy exploring ideas that combine creativity, engineering and innovation.
 - **Virtuonix, Chandigarh University** — Joint Secretary; contributing to an AR/VR, gaming and emerging-technology community.
 - **Gamethon / AI Fest** — Runner-up.
 
-## `04 // TECHNOLOGY STACK`
+## `04 // SKILL MATRIX`
 
-**Development**
+### Programming languages & web foundations
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<div>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+</div>
 
-**Creative Technology**
+- **Languages:** C, C++, C#, Java, Kotlin, JavaScript, TypeScript, SQL.
+- **Web foundations:** HTML, HTML5, CSS, CSS3.
+- **Backend concepts:** Node.js, authentication and authorization.
 
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity)
-![Unreal Engine](https://img.shields.io/badge/Unreal-313131?style=flat-square&logo=unrealengine)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+### Mobile & application development
 
-**Tools & Platforms**
+- Android Studio, Kotlin for Android, Java for Android.
+- Firebase Authentication, Cloud Firestore, push notifications.
+- Flutter and application deployment.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+### Game development & interactive systems
+
+- **Engines:** Unity, Unreal Engine, Godot.
+- **Unity:** C# for Unity, Unity UI, Shader Graph, materials, particle systems.
+- **Game systems:** Game physics, animation systems, character controllers, level design, multiplayer systems and game optimization.
+- **Unreal:** Blueprints and Unreal materials.
+
+### AR / VR / XR & spatial computing
+
+- Virtual Reality (VR), Augmented Reality (AR), Mixed Reality (MR).
+- OpenXR, XR Interaction Toolkit, Meta Quest Development.
+- ARCore, ARKit, Vuforia, MRTK.
+- VR locomotion, hand tracking and spatial computing.
+- 3D interaction design and immersive UX.
+
+### 3D design & content creation
+
+- **3D tools:** Blender, Autodesk Maya, 3ds Max, Cinema 4D, Substance Painter, ZBrush, SketchUp.
+- **3D pipeline:** 3D modelling, texturing, rigging, 3D animation, lighting and rendering.
+- **Creative tools:** Adobe Photoshop, Adobe Premiere Pro, After Effects, DaVinci Resolve, Canva.
+- **Creative skills:** UI/UX design, Figma UI design, wireframing, prototyping, color grading, video editing, motion graphics and visual storytelling.
+
+### AI, databases & cloud
+
+- **AI workflows:** Prompt engineering.
+- **Databases:** MySQL, Firebase, Firestore, Oracle Database.
+- **Cloud platforms:** Microsoft Azure, Google Cloud.
+
+### Developer tools, platforms & quality
+
+- **Version control:** Git, GitHub, GitLab.
+- **Development tools:** VS Code, Visual Studio, Android Studio, Figma.
+- **Platforms:** Windows.
+- **Automation & quality:** GitHub Actions, unit testing, debugging.
+- **Networking:** DNS.
+
+### Software engineering & problem solving
+
+- Object-Oriented Programming (OOP).
+- Algorithms, system design and software architecture.
+- Problem solving.
+
+### Leadership & professional skills
+
+- Team leadership, project management and team coordination.
+- Community building and event management.
+- Public speaking and technical presentations.
+- Social media management and creative direction.
+- Communication and collaboration.
+
+### `// CURRENTLY LEARNING`
+
+These are active learning areas, kept separate from the main skill list:
+
+![PowerShell](https://img.shields.io/badge/PowerShell-Learning-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![JavaScript ES6+](https://img.shields.io/badge/JavaScript_ES6+-Learning-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-Learning-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-Learning-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Data Structures](https://img.shields.io/badge/Data_Structures-Learning-8A2BE2?style=flat-square)
 
 ## `05 // GITHUB ANALYTICS`
 
@@ -97,7 +161,7 @@ I enjoy exploring ideas that combine creativity, engineering and innovation.
 
 ## `07 // CONNECT`
 
-Interested in technology, immersive experiences, innovation and meaningful collaborations.
+Interested in immersive technology, game development, innovation and meaningful collaborations.
 
 Let's build something that matters.
 
