@@ -1,15 +1,33 @@
 <div align="center">
 
-
-# `> SYSTEM.ONLINE()`
-### AR / VR Developer · Game & 3D Technology · Creative Technologist
+<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/rudhr-hud.svg" alt="Rudhr Ahuja — Building Beyond the Screen" width="100%"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-rudhrisafk-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rudhrisafk)
 [![Profile Views](https://komarev.com/ghpvc/?username=rudhrisafk&style=for-the-badge&color=7C3AED)](https://github.com/rudhrisafk)
 
-`[ STATUS: BUILDING ]` · `[ MODE: CREATE > CONSUME ]`
+`[ SYSTEM: ONLINE ]` · `[ STATUS: BUILDING ]` · `[ MODE: CREATE > CONSUME ]`
 
 </div>
+
+## `00 // DEVELOPER HUD`
+
+| MODULE | CURRENT STATE |
+|:--|:--|
+| **Primary domain** | AR / VR · XR · Game Development |
+| **Creative layer** | 3D · Video Editing · Visual Storytelling |
+| **Engineering layer** | Software · Android · Web Technologies |
+| **Current objective** | Build useful things. Explore impossible ideas. |
+
+```bash
+$ whoami
+Rudhr Ahuja — developer, creator, technology explorer
+
+$ focus --now
+XR / immersive tech / game development / creative engineering
+
+$ philosophy
+think_beyond_limits(); build_with_purpose(); keep_exploring();
+```
 
 ---
 
@@ -183,6 +201,16 @@ My current direction is focused on building practical experience across:
 - **Creative technology:** Combining visual storytelling, design and engineering.
 
 I prefer learning through hands-on projects, testing ideas and improving through iteration.
+
+## `10 // CONTRIBUTION SNAKE`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/output/github-contribution-grid-snake.svg"/>
+    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/output/github-contribution-grid-snake.svg" width="100%"/>
+  </picture>
+</div>
 
 ## `09 // ESTABLISH CONNECTION`
 
