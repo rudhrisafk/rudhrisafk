@@ -56,6 +56,19 @@ I enjoy turning ambitious ideas into interactive experiences — from virtual en
 - **Virtuonix · Chandigarh University** — Joint Secretary; contributing to an AR/VR, gaming and emerging-technology community.
 - **Gamethon / AI Fest** — Runner-up.
 
+## `04 // ACHIEVEMENTS & RECOGNITION`
+
+<div align="center">
+
+| 🏆 PLACEMENT | EVENT |
+|:--:|:--|
+| **RUNNER-UP** 🥈 | **Game Development Challenge** · AI Fest |
+| **2ND RUNNER-UP** 🥉 | **Game Dev Challenge** · XR Convergence |
+
+</div>
+
+**Built through experimentation, teamwork and a passion for interactive technology.**
+
 ## `04 // TECH ARSENAL`
 
 <details open>
@@ -161,7 +174,7 @@ Figma UI Design · UI/UX Design · Wireframing · Prototyping · Adobe Photoshop
 Git · GitHub · GitLab · VS Code · Visual Studio · Android Studio · Windows · PowerShell · GitHub Actions · Unit Testing · Debugging · DNS · System Design · Software Architecture
 </details>
 
-## `05 // CURRENTLY LEARNING`
+## `06 // CURRENTLY LEARNING`
 
 > Current focus — actively improving these skills:
 
@@ -171,7 +184,7 @@ Git · GitHub · GitLab · VS Code · Visual Studio · Android Studio · Windows
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Data Structures](https://img.shields.io/badge/Data%20Structures-8A2BE2?style=flat-square)
 
-## `06 // BEYOND THE CODE`
+## `07 // BEYOND THE CODE`
 
 I enjoy working where technology meets creativity and real-world impact.
 
@@ -182,7 +195,7 @@ I enjoy working where technology meets creativity and real-world impact.
 
 **Core mindset:** Problem Solving · Curiosity · Experimentation · Visual Thinking · Continuous Learning · Prompt Engineering
 
-## `07 // PROJECT SPOTLIGHT`
+## `08 // PROJECT SPOTLIGHT`
 
 A few repositories and builds from my GitHub:
 
@@ -191,7 +204,7 @@ A few repositories and builds from my GitHub:
 - [**Dice Rolling Simulator**](https://github.com/rudhrisafk/Dice-Rolling-Simulator) — A small programming project.
 - [**Infix to Postfix Converter**](https://github.com/rudhrisafk/infix-to-postfix-converter) — A data-structures and expression-conversion project.
 
-## `08 // WHAT I'M EXPLORING`
+## `09 // WHAT I'M EXPLORING`
 
 My current direction is focused on building practical experience across:
 
@@ -202,7 +215,7 @@ My current direction is focused on building practical experience across:
 
 I prefer learning through hands-on projects, testing ideas and improving through iteration.
 
-## `10 // CONTRIBUTION SNAKE`
+## `11 // CONTRIBUTION SNAKE`
 
 <div align="center">
   <picture>
@@ -212,7 +225,7 @@ I prefer learning through hands-on projects, testing ideas and improving through
   </picture>
 </div>
 
-## `09 // ESTABLISH CONNECTION`
+## `10 // ESTABLISH CONNECTION`
 
 Interested in immersive technology, game development, creative engineering and ambitious ideas.
 
