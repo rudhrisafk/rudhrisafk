@@ -7,7 +7,7 @@
 
 ### AR/VR Developer | Creative Technologist | AI Explorer
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rudhrisafk)
 
 
 </div>
@@ -48,7 +48,13 @@ I enjoy exploring ideas that combine creativity, engineering and innovation.
 | Nangal Seva | Hyperlocal community service platform |
 | Experimental Lab | Exploring AI, AR/VR and interactive technologies |
 
-## `03 // TECHNOLOGY STACK`
+## `03 // EXPERIENCE & LEADERSHIP`
+
+- **Samsung** — Worked with Samsung.
+- **Virtuonix, Chandigarh University** — Joint Secretary; contributing to an AR/VR, gaming and emerging-technology community.
+- **Gamethon / AI Fest** — Runner-up.
+
+## `04 // TECHNOLOGY STACK`
 
 **Development**
 
@@ -69,27 +75,27 @@ I enjoy exploring ideas that combine creativity, engineering and innovation.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 
-## `04 // GITHUB ANALYTICS`
+## `05 // GITHUB ANALYTICS`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=8A2BE2&text_color=FFFFFF" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rudhrisafk&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=8A2BE2&text_color=FFFFFF" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=FFFFFF" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudhrisafk&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=FFFFFF" />
 
-<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=050816&ring=00E5FF&fire=8A2BE2" />
+<img width="90%" src="https://streak-stats.demolab.com?user=rudhrisafk&theme=tokyonight&hide_border=true&background=050816&ring=00E5FF&fire=8A2BE2" />
 
 </div>
 
-## `05 // CONTRIBUTION MATRIX`
+## `06 // CONTRIBUTION MATRIX`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
+<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
 
 </div>
 
-## `06 // CONNECT`
+## `07 // CONNECT`
 
 Interested in technology, immersive experiences, innovation and meaningful collaborations.
 
