@@ -155,23 +155,34 @@ Git · GitHub · GitLab · VS Code · Visual Studio · Android Studio · Windows
 
 ## `06 // BEYOND THE CODE`
 
-**Leadership & collaboration:** Team Leadership · Project Management · Community Building · Event Management · Public Speaking · Technical Presentations · Social Media Management · Team Coordination · Creative Direction · Communication · Collaboration
+I enjoy working where technology meets creativity and real-world impact.
+
+- **Leadership:** Joint Secretary at Virtuonix, contributing to an emerging-technology community.
+- **Community:** Interested in initiatives that use technology, collaboration and creativity to solve local problems.
+- **Creative work:** Video editing, color grading, motion graphics and visual storytelling.
+- **Teamwork:** Coordinating people, communicating ideas, organizing activities and turning concepts into deliverables.
 
 **Core mindset:** Problem Solving · Curiosity · Experimentation · Visual Thinking · Continuous Learning · Prompt Engineering
 
-## `07 // GITHUB TELEMETRY`
+## `07 // PROJECT SPOTLIGHT`
 
-<div align="center">
+A few repositories and builds from my GitHub:
 
+- [**Numero**](https://github.com/rudhrisafk/Numero) — A numerology-focused application project.
+- [**Nangal Seva**](https://github.com/rudhrisafk/nagal-seva) — A community-focused digital platform concept.
+- [**Dice Rolling Simulator**](https://github.com/rudhrisafk/Dice-Rolling-Simulator) — A small programming project.
+- [**Infix to Postfix Converter**](https://github.com/rudhrisafk/infix-to-postfix-converter) — A data-structures and expression-conversion project.
 
-</div>
+## `08 // WHAT I'M EXPLORING`
 
-## `08 // CONTRIBUTION MATRIX`
+My current direction is focused on building practical experience across:
 
-<div align="center">
+- **Immersive technology:** VR interactions, XR development and spatial experiences.
+- **Game development:** Real-time environments, gameplay systems and interactive 3D.
+- **Application development:** Android, web technologies, backend fundamentals and databases.
+- **Creative technology:** Combining visual storytelling, design and engineering.
 
-
-</div>
+I prefer learning through hands-on projects, testing ideas and improving through iteration.
 
 ## `09 // ESTABLISH CONNECTION`
 
