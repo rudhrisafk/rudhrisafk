@@ -8,8 +8,7 @@
 ### AR/VR Developer | Creative Technologist | AI Explorer
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+
 
 </div>
 
