@@ -82,11 +82,15 @@ I enjoy turning ambitious ideas into interactive experiences — from virtual en
 
 ## `04.1 // SKILL MATRIX`
 
-A visual map of the tools and domains I explore. Categories show areas of work, not proficiency ratings.
+A quick overview of the technology areas I work with and explore. These are areas of experience and learning, not proficiency ratings.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/skill-matrix.svg" alt="Skill matrix covering software, immersive technology, apps and cloud, 3D creative tools, and engineering workflow" width="100%"/>
-</div>
+| DOMAIN | TOOLS & TECHNOLOGIES |
+|:--|:--|
+| **Software & Web** | C · C++ · C# · Java · Kotlin · JavaScript · TypeScript · SQL · HTML · CSS · Node.js · PowerShell |
+| **Immersive Technology** | Unity · Unreal Engine · OpenXR · Meta Quest · ARCore · ARKit · Vuforia · XR Interaction Toolkit |
+| **Apps, Backend & Cloud** | Android Studio · Flutter · Firebase · MySQL · Oracle · Microsoft Azure · Google Cloud |
+| **3D & Creative** | Blender · Maya · 3ds Max · Cinema 4D · ZBrush · Photoshop · Premiere Pro · After Effects · DaVinci Resolve · Figma |
+| **Engineering Workflow** | Git · GitHub · GitLab · GitHub Actions · VS Code · Visual Studio · Debugging · Testing |
 
 ## `05 // TECH ARSENAL`
 
@@ -225,8 +229,17 @@ A few repositories and builds from my GitHub:
 
 ### PROJECT UNIVERSE
 
+| PROJECT | ORBIT | WHAT IT'S ABOUT |
+|:--|:--|:--|
+| **NEUROPLAY** | 🧠 **XR / Health Tech** | A VR neurorehabilitation concept exploring interactive recovery experiences. |
+| **Nangal Seva** | 🌐 **Community Tech** | A hyperlocal platform concept connecting residents, local services and civic concerns. |
+| **Numero** | 🔢 **Application Development** | A numerology-focused app project. |
+| **XR Experimental Lab** | 🥽 **Immersive Tech** | Prototypes exploring interactive 3D worlds, game systems and spatial experiences. |
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/project-universe.svg" alt="Project universe map connecting NEUROPLAY, Nangal Seva, Numero and XR Experimental Lab" width="100%"/>
+
+**ONE CORE: BUILD · EXPERIMENT · ITERATE**
+
 </div>
 
 ## `09 // WHAT I'M EXPLORING`
