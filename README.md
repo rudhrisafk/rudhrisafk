@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:101D3A,100:00E5FF&height=210&section=header&text=RUDHR%20AHUJA&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=BUILDING%20DIGITAL%20WORLDS%20%7C%20ENGINEERING%20THE%20UNSEEN&descAlignY=60&descSize=13" width="100%" />
 
 # `> SYSTEM.ONLINE()`
 ### AR / VR Developer · Game & 3D Technology · Creative Technologist
@@ -50,6 +49,7 @@ I enjoy turning ambitious ideas into interactive experiences — from virtual en
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![JavaScript ES6+](https://img.shields.io/badge/JavaScript%20ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -137,9 +137,10 @@ Figma UI Design · UI/UX Design · Wireframing · Prototyping · Adobe Photoshop
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-Git · GitHub · GitLab · VS Code · Visual Studio · Android Studio · Windows · GitHub Actions · Unit Testing · Debugging · DNS · System Design · Software Architecture
+Git · GitHub · GitLab · VS Code · Visual Studio · Android Studio · Windows · PowerShell · GitHub Actions · Unit Testing · Debugging · DNS · System Design · Software Architecture
 </details>
 
 ## `05 // CURRENTLY LEARNING`
@@ -162,9 +163,6 @@ Git · GitHub · GitLab · VS Code · Visual Studio · Android Studio · Windows
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rudhrisafk&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=8A2BE2&text_color=FFFFFF" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudhrisafk&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=FFFFFF" />
-<img width="90%" src="https://streak-stats.demolab.com?user=rudhrisafk&theme=tokyonight&hide_border=true&background=050816&ring=00E5FF&fire=8A2BE2" />
 
 </div>
 
@@ -172,7 +170,6 @@ Git · GitHub · GitLab · VS Code · Visual Studio · Android Studio · Windows
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
 
 </div>
 
@@ -188,6 +185,5 @@ Interested in immersive technology, game development, creative engineering and a
 
 **`THINK BEYOND LIMITS // BUILD WITH PURPOSE // KEEP EXPLORING`**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,100:050816&height=110&section=footer" width="100%" />
 
 </div>
