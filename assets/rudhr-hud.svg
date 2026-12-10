@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Rudhr Ahuja — Developer HUD</title>
+  <desc id="desc">A dark futuristic terminal interface introducing Rudhr Ahuja and his interests in XR, game development, and creative technology.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d18"/>
+      <stop offset="1" stop-color="#11102a"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff"/>
+      <stop offset=".52" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#00ffa3"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8aa0c8" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="url(#neon)" stroke-opacity=".8" stroke-width="2"/>
+  <path d="M34 76H1166" stroke="#00e5ff" stroke-opacity=".35"/>
+  <circle cx="38" cy="39" r="6" fill="#ff5f57"/><circle cx="60" cy="39" r="6" fill="#febc2e"/><circle cx="82" cy="39" r="6" fill="#28c840"/>
+  <text x="112" y="44" fill="#8ea3c7" font-family="monospace" font-size="15" letter-spacing="2">RUDHR.EXE // PERSONAL DEVELOPER INTERFACE</text>
+  <text x="62" y="155" fill="#eaf6ff" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="800" letter-spacing="2">RUDHR AHUJA</text>
+  <text x="66" y="198" fill="url(#neon)" font-family="monospace" font-size="23" font-weight="700" filter="url(#glow)">BUILDING BEYOND THE SCREEN_</text>
+  <text x="66" y="246" fill="#b8c5dc" font-family="monospace" font-size="17">AR / VR  •  GAME DEVELOPMENT  •  CREATIVE TECHNOLOGY  •  SOFTWARE</text>
+  <rect x="66" y="282" width="220" height="34" rx="7" fill="#00e5ff" fill-opacity=".1" stroke="#00e5ff" stroke-opacity=".65"/>
+  <text x="82" y="304" fill="#67efff" font-family="monospace" font-size="14">[ SYSTEM: ONLINE ]</text>
+  <path d="M1015 122h110v110h-110z" fill="#111a30" stroke="#7c3aed" stroke-opacity=".8"/>
+  <path d="M1032 176l28-28 28 28-28 28z" fill="none" stroke="#00e5ff" stroke-width="2" filter="url(#glow)"/>
+  <circle cx="1060" cy="176" r="8" fill="#7c3aed"/>
+  <path d="M990 104h160M990 250h160" stroke="#00e5ff" stroke-opacity=".35"/>
+  <text x="990" y="286" fill="#7185a8" font-family="monospace" font-size="12" letter-spacing="2">EXPLORE // BUILD // REPEAT</text>
+</svg>
