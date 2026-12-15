@@ -1,47 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Neural Constellation — Rudhr Ahuja</title>
+<desc id="desc">An animated network of connected nodes with moving signal pulses, orbital rings and a glowing central hub.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#030611"/><stop offset=".55" stop-color="#07152B"/><stop offset="1" stop-color="#17082A"/></linearGradient>
- <linearGradient id="wire" x2="1"><stop stop-color="#00F5FF"/><stop offset=".55" stop-color="#786BFF"/><stop offset="1" stop-color="#FF4FCB"/></linearGradient>
- <radialGradient id="halo"><stop stop-color="#00E5FF" stop-opacity=".28"/><stop offset="1" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
- <filter id="g"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B16"/><stop offset=".52" stop-color="#10152A"/><stop offset="1" stop-color="#21102B"/></linearGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#42E8E0"/><stop offset=".52" stop-color="#8A7CFF"/><stop offset="1" stop-color="#FF78B7"/></linearGradient>
+<radialGradient id="core"><stop stop-color="#F8FFFF"/><stop offset=".12" stop-color="#71F6F0"/><stop offset=".42" stop-color="#7B78FF" stop-opacity=".72"/><stop offset="1" stop-color="#7B78FF" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8AA5D8" stroke-opacity=".09"/></pattern>
 </defs>
-<rect width="1200" height="520" rx="22" fill="url(#bg)"/>
-<g opacity=".16" stroke="#5EDFFF" stroke-width="1">
-<path d="M0 80H1200M0 160H1200M0 240H1200M0 320H1200M0 400H1200M0 480H1200"/>
-<path d="M80 0V520M160 0V520M240 0V520M320 0V520M400 0V520M480 0V520M560 0V520M640 0V520M720 0V520M800 0V520M880 0V520M960 0V520M1040 0V520M1120 0V520"/>
-</g>
-<circle cx="810" cy="260" r="235" fill="url(#halo)"/>
-<g fill="none" stroke="url(#wire)" stroke-width="1.4" opacity=".72">
-<path d="M620 90L760 135L900 75L1040 150L1110 260L1010 380L870 430L730 365L610 430L520 300L620 90"/>
-<path d="M620 90L700 245L760 135L870 250L900 75M700 245L520 300L730 365L870 250L1010 380M700 245L810 260L1040 150M810 260L1110 260L870 430M870 250L1010 380M610 430L700 245M730 365L810 260L870 430"/>
-<path d="M760 135L810 260L900 75M620 90L870 250L1110 260" stroke-dasharray="5 10" opacity=".55"/>
-</g>
-<g fill="none" stroke="#00F5FF" stroke-width="3" filter="url(#g)" stroke-linecap="round">
-<path d="M620 90L760 135L900 75"><animate attributeName="stroke-dasharray" values="0 500;180 500;0 500" dur="3.8s" repeatCount="indefinite"/></path>
-<path d="M520 300L700 245L870 250L1040 150"><animate attributeName="stroke-dasharray" values="0 600;220 600;0 600" dur="4.6s" repeatCount="indefinite"/></path>
-<path d="M610 430L730 365L810 260L1110 260"><animate attributeName="stroke-dasharray" values="0 650;240 650;0 650" dur="5.1s" repeatCount="indefinite"/></path>
-</g>
-<g filter="url(#g)">
- <g fill="#07152B" stroke="#00F5FF" stroke-width="2">
-  <circle cx="620" cy="90" r="9"/><circle cx="760" cy="135" r="12"/><circle cx="900" cy="75" r="8"/><circle cx="1040" cy="150" r="11"/><circle cx="1110" cy="260" r="8"/><circle cx="1010" cy="380" r="12"/><circle cx="870" cy="430" r="8"/><circle cx="730" cy="365" r="11"/><circle cx="610" cy="430" r="8"/><circle cx="520" cy="300" r="10"/><circle cx="700" cy="245" r="13"/><circle cx="870" cy="250" r="10"/>
- </g>
- <g fill="#E9FFFF">
-  <circle cx="620" cy="90" r="3"/><circle cx="760" cy="135" r="4"/><circle cx="900" cy="75" r="3"/><circle cx="1040" cy="150" r="4"/><circle cx="1110" cy="260" r="3"/><circle cx="1010" cy="380" r="4"/><circle cx="870" cy="430" r="3"/><circle cx="730" cy="365" r="4"/><circle cx="610" cy="430" r="3"/><circle cx="520" cy="300" r="4"/><circle cx="700" cy="245" r="5"/><circle cx="870" cy="250" r="4"/>
- </g>
- <circle cx="810" cy="260" r="32" fill="#07152B" stroke="#FF4FCB" stroke-width="2"><animate attributeName="r" values="28;38;28" dur="3s" repeatCount="indefinite"/></circle>
- <circle cx="810" cy="260" r="12" fill="#EFFFFF"><animate attributeName="r" values="8;15;8" dur="3s" repeatCount="indefinite"/></circle>
-</g>
-<g fill="#A9C6E8" font-family="monospace" font-size="11" letter-spacing="2">
-<text x="590" y="55">NODE_01</text><text x="770" y="110">SYNAPSE</text><text x="910" y="55">NODE_03</text><text x="1035" y="125">NODE_04</text><text x="825" y="310" fill="#FF7DDB">CORE // ACTIVE</text>
-</g>
+<rect width="1200" height="520" rx="22" fill="url(#bg)"/><rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+<g fill="#DCEBFF" opacity=".7"><circle cx="78" cy="78" r="1.5"/><circle cx="390" cy="72" r="1"/><circle cx="470" cy="435" r="1.4"/><circle cx="1135" cy="92" r="1.2"/><circle cx="1090" cy="455" r="1.5"/><circle cx="650" cy="45" r="1"/></g>
 <g font-family="Arial,Helvetica,sans-serif">
-<text x="68" y="105" fill="#00F5FF" font-size="13" letter-spacing="5">EXPERIMENTAL INTELLIGENCE LAB</text>
-<text x="64" y="190" fill="#F2F6FF" font-size="48" font-weight="800">NEURAL</text>
-<text x="64" y="247" fill="#F2F6FF" font-size="48" font-weight="800">CONSTELLATION<span fill="#00E5FF">.</span></text>
-<path d="M68 276H430" stroke="url(#wire)" stroke-width="2"/>
-<text x="68" y="316" fill="#B8C9E7" font-size="16" letter-spacing="2">A NETWORK OF IDEAS IN MOTION</text>
-<text x="68" y="355" fill="#738BAF" font-size="12" letter-spacing="2">LEARN  /  CONNECT  /  CREATE  /  REPEAT</text>
-<text x="68" y="455" fill="#00F5FF" font-size="11" letter-spacing="3">[ NEURAL ACTIVITY: SIMULATED ]</text>
+<text x="70" y="105" fill="#72EDE8" font-size="13" letter-spacing="5">FIELD NOTES / EXPERIMENT 001</text>
+<text x="66" y="190" fill="#F5F7FF" font-size="49" font-weight="700" letter-spacing="1">IDEAS IN</text>
+<text x="66" y="248" fill="#F5F7FF" font-size="49" font-weight="700" letter-spacing="1">ORBIT<tspan fill="#72EDE8">.</tspan></text>
+<path d="M70 276H400" stroke="url(#line)" stroke-width="2"/>
+<text x="70" y="316" fill="#B9C7E2" font-size="15" letter-spacing="2">A STUDY OF CONNECTIONS &amp; CURIOSITY</text>
+<text x="70" y="350" fill="#8395B8" font-size="12" letter-spacing="2">OBSERVE / CONNECT / EXPERIMENT</text>
+<text x="70" y="462" fill="#72EDE8" font-size="11" letter-spacing="3">[ VISUAL SIMULATION // NOT LIVE AI ]</text>
 </g>
-<rect x="1" y="1" width="1198" height="518" rx="21" fill="none" stroke="#4BEAFF" stroke-opacity=".55"/>
+<g transform="translate(835 260)">
+<circle r="205" fill="none" stroke="#7185B9" stroke-opacity=".14"/>
+<circle r="155" fill="none" stroke="#72EDE8" stroke-opacity=".22" stroke-dasharray="3 11"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="52s" repeatCount="indefinite"/></circle>
+<ellipse rx="190" ry="76" fill="none" stroke="url(#line)" stroke-opacity=".5" stroke-width="1.2" transform="rotate(-28)"><animateTransform attributeName="transform" additive="sum" type="rotate" from="0" to="360" dur="38s" repeatCount="indefinite"/></ellipse>
+<ellipse rx="155" ry="112" fill="none" stroke="#8B7CFF" stroke-opacity=".35" transform="rotate(42)"/>
+<g fill="none" stroke="url(#line)" stroke-width="1.5" opacity=".68">
+<path d="M-170 -82L-78 -145L32 -132L130 -70L164 36L92 137L-28 164L-143 104L-170 -82"/>
+<path d="M-170 -82L-72 8L-78 -145M-72 8L32 -132L48 18L130 -70M-72 8L-143 104L48 18L92 137M48 18L164 36M-28 164L48 18L130 -70M-143 104L-28 164"/>
+<path d="M-78 -145L48 18L164 36M-170 -82L-28 164" stroke-dasharray="4 8" opacity=".5"/>
+</g>
+<g fill="none" stroke="#E7FFFF" stroke-width="2.5" stroke-linecap="round" filter="url(#glow)">
+<path d="M-170 -82L-78 -145L32 -132"><animate attributeName="stroke-dasharray" values="0 420;145 420;0 420" dur="4.2s" repeatCount="indefinite"/></path>
+<path d="M-143 104L-72 8L48 18L130 -70"><animate attributeName="stroke-dasharray" values="0 480;175 480;0 480" dur="5.1s" repeatCount="indefinite"/></path>
+<path d="M-28 164L48 18L164 36"><animate attributeName="stroke-dasharray" values="0 430;150 430;0 430" dur="4.7s" repeatCount="indefinite"/></path>
+</g>
+<g filter="url(#glow)">
+<g fill="#111A35" stroke="#72EDE8" stroke-width="2"><circle cx="-170" cy="-82" r="8"/><circle cx="-78" cy="-145" r="10"/><circle cx="32" cy="-132" r="7"/><circle cx="130" cy="-70" r="10"/><circle cx="164" cy="36" r="8"/><circle cx="92" cy="137" r="10"/><circle cx="-28" cy="164" r="8"/><circle cx="-143" cy="104" r="10"/><circle cx="-72" cy="8" r="12"/><circle cx="48" cy="18" r="9"/></g>
+<g fill="#F4FFFF"><circle cx="-170" cy="-82" r="2.5"/><circle cx="-78" cy="-145" r="3"/><circle cx="32" cy="-132" r="2.5"/><circle cx="130" cy="-70" r="3"/><circle cx="164" cy="36" r="2.5"/><circle cx="92" cy="137" r="3"/><circle cx="-28" cy="164" r="2.5"/><circle cx="-143" cy="104" r="3"/><circle cx="-72" cy="8" r="4"/><circle cx="48" cy="18" r="3"/></g>
+<circle r="50" fill="url(#core)"><animate attributeName="opacity" values=".65;1;.65" dur="3.2s" repeatCount="indefinite"/></circle>
+<circle r="17" fill="#F3FFFF"><animate attributeName="r" values="13;18;13" dur="3.2s" repeatCount="indefinite"/></circle>
+<circle r="31" fill="none" stroke="#FF86C7" stroke-width="1.5"><animate attributeName="r" values="25;37;25" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;.15;.7" dur="3.2s" repeatCount="indefinite"/></circle>
+</g>
+<g fill="#B9C9E6" font-family="monospace" font-size="10" letter-spacing="1.5"><text x="-190" y="-105">INPUT</text><text x="-64" y="-171">NODE_02</text><text x="139" y="-94">LINK</text><text x="67" y="72" fill="#FF9BD0">CORE</text></g>
+</g>
+<rect x="1" y="1" width="1198" height="518" rx="21" fill="none" stroke="#72EDE8" stroke-opacity=".42"/>
 </svg>
