@@ -1,39 +1,44 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/animated-portal.svg" alt="Rudhr  — Building Beyond the Screen" width="100%"/>
+<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/animated-portal.svg" alt="Rudhr Ahuja — Emerald tech interface" width="100%"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-rudhrisafk-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rudhrisafk)
-[![Profile Views](https://komarev.com/ghpvc/?username=rudhrisafk&style=for-the-badge&color=7C3AED)](https://github.com/rudhrisafk)
+[![GitHub](https://img.shields.io/badge/GitHub-rudhrisafk-16D968?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rudhrisafk)
+[![Profile Views](https://komarev.com/ghpvc/?username=rudhrisafk&style=for-the-badge&color=087F43)](https://github.com/rudhrisafk)
 
-`[ SYSTEM: ONLINE ]` · `[ STATUS: BUILDING ]` · `[ MODE: CREATE > CONSUME ]`
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=600&size=17&duration=2400&pause=650&color=35FF8B&center=true&vCenter=true&width=760&lines=BOOTING+CREATIVE+SYSTEMS...;XR+%2F+GAME+TECH+%2F+IMMERSIVE+WORLDS;TURNING+WILD+IDEAS+INTO+REAL+BUILDS;THINK+BEYOND+LIMITS._" alt="Animated green system status"/>
 
 </div>
 
-## `00 // DEVELOPER HUD`
+## `00 // OPERATOR CONSOLE`
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=2600&pause=700&color=00E5FF&center=true&vCenter=true&width=720&lines=INITIALIZING+CREATIVE+SYSTEMS...;EXPLORING+IMMERSIVE+REALITIES;BUILDING+INTERACTIVE+EXPERIENCES;THINK+BEYOND+LIMITS." alt="Animated system status"/>
+| SYSTEM MODULE | CURRENT DIRECTIVE |
+|:--|:--|
+| **CORE DOMAIN** | AR / VR · XR · Game Development |
+| **CREATIVE ENGINE** | 3D · Editing · Motion · Visual Storytelling |
+| **BUILD PIPELINE** | Software · Android · Web · Interactive Systems |
+| **ACTIVE EXPERIMENTS** | NEUROPLAY · Nangal Seva · Virtuonix |
 
 </div>
 
-| MODULE | CURRENT STATE |
-|:--|:--|
-| **Primary domain** | AR / VR · XR · Game Development |
-| **Creative layer** | 3D · Video Editing · Visual Storytelling |
-| **Engineering layer** | Software · Android · Web Technologies |
-| **Current objective** | Build useful things. Explore impossible ideas. |
-
-```bash
-$ whoami
-Rudhr Ahuja — developer, creator, technology explorer
-
-$ focus --now
-XR / immersive tech / game development / creative engineering
-
-$ philosophy
-think_beyond_limits(); build_with_purpose(); keep_exploring();
+```console
+┌─ RUDHR OS // PERSONAL BUILD INTERFACE ──────────────────┐
+│                                                        │
+│  operator   : Rudhr Ahuja                              │
+│  designation: Developer / Creator / XR Explorer        │
+│  directive  : BUILD > SCROLL                            │
+│  mindset    : curiosity.exe  |  purpose.dll             │
+│                                                        │
+│  $ launch --ideas                                       │
+│  [OK] immersive worlds                                  │
+│  [OK] useful applications                               │
+│  [OK] experiments without a template                    │
+│                                                        │
+└────────────────────────────────────────────────────────┘
 ```
+
+> **Not here to collect tools. Here to build things with them.**
 
 ---
 
