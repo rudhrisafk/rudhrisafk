@@ -2,15 +2,18 @@
 
 <table border="0" cellpadding="0" cellspacing="0">
 <tr>
-<td align="center" valign="middle" width="220">
-<img src="https://github.com/rudhrisafk.png" width="168" height="168" alt="Rudhr Ahuja profile picture" style="border-radius:50%; border:2px solid #22c55e;"/>
+<td width="190" align="center" valign="middle">
+<img src="https://github.com/rudhrisafk.png" width="154" alt="Rudhr Ahuja profile picture"/>
 </td>
 <td align="left" valign="middle">
-<h1>RUDHR AHUJA</h1>
-<p><strong>Developer</strong></p>
+<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/profile-hero.svg" width="100%" alt="Rudhr Ahuja — Game Developer and Creative Technologist"/>
 </td>
 </tr>
 </table>
+
+[![GAME DEVELOPMENT](https://img.shields.io/badge/GAME_DEVELOPMENT-14251B?style=for-the-badge&logo=unity&logoColor=9EFFB8)](https://github.com/rudhrisafk)
+[![AR / VR](https://img.shields.io/badge/AR_/_VR-14251B?style=for-the-badge&logo=oculus&logoColor=9EFFB8)](https://github.com/rudhrisafk)
+[![CREATIVE TECHNOLOGY](https://img.shields.io/badge/CREATIVE_TECH-14251B?style=for-the-badge&logo=blender&logoColor=9EFFB8)](https://github.com/rudhrisafk)
 
 </div>
 
