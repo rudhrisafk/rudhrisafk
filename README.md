@@ -1,8 +1,20 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/animated-portal.svg" alt="Rudhr Ahuja — emerald green creative technology infographic" width="100%"/>
+<table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td align="center" valign="middle" width="220">
+<img src="https://github.com/rudhrisafk.png" width="168" height="168" alt="Rudhr Ahuja profile picture" style="border-radius:50%; border:2px solid #22c55e;"/>
+</td>
+<td align="left" valign="middle">
+<h1>RUDHR AHUJA</h1>
+<p><strong>Developer</strong></p>
+</td>
+</tr>
+</table>
 
 </div>
+
+---
 
 ## `01 // NEURAL CONSTELLATION`
 
