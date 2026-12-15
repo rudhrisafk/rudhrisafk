@@ -6,7 +6,7 @@
 <img src="https://github.com/rudhrisafk.png" width="154" alt="Rudhr Ahuja profile picture"/>
 </td>
 <td align="left" valign="middle">
-<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/profile-hero.svg" width="100%" alt="Rudhr Ahuja — Game Developer and Creative Technologist"/>
+<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/profile-hero.svg" width="100%" alt="Rudhr — Game Developer and Creative Technologist"/>
 </td>
 </tr>
 </table>
