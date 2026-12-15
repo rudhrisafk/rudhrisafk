@@ -1,9 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="t d">
-<title id="t">Rudhr Ahuja — Game Developer and Creative Technologist</title><desc id="d">Polished minimal futuristic emerald banner with subtle animated light sweep and developer specialisms.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07130D"/><stop offset=".55" stop-color="#0B2115"/><stop offset="1" stop-color="#07110C"/></linearGradient><linearGradient id="green"><stop stop-color="#75F0A5"/><stop offset=".5" stop-color="#D1FFE0"/><stop offset="1" stop-color="#42C979"/></linearGradient><linearGradient id="sweep"><stop stop-color="#39F58C" stop-opacity="0"/><stop offset=".5" stop-color="#39F58C" stop-opacity=".2"/><stop offset="1" stop-color="#39F58C" stop-opacity="0"/></linearGradient><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#9BFFC0" stroke-opacity=".05"/></pattern><filter id="blur"><feGaussianBlur stdDeviation="14"/></filter></defs>
-<rect width="1000" height="340" rx="18" fill="url(#bg)"/><rect width="1000" height="340" rx="18" fill="url(#grid)"/><rect x="1" y="1" width="998" height="338" rx="17" fill="none" stroke="#28794A"/>
-<path d="M22 65V24Q22 18 28 18H70M930 18H972Q978 18 978 24V65M22 275V316Q22 322 28 322H70M930 322H972Q978 322 978 316V275" fill="none" stroke="#53E98D" stroke-width="2"/>
-<ellipse cx="850" cy="170" rx="145" ry="112" fill="#20C968" opacity=".1" filter="url(#blur)"/><path d="M700 0L1000 0V340H790Z" fill="#1C6D3B" opacity=".07"/><g fill="none" stroke="#58E995" stroke-opacity=".2"><path d="M700 0L980 340M780 0L1000 270M700 100L900 340"/><path d="M750 0V340M830 0V340M910 0V340"/></g>
-<g font-family="Arial,Helvetica,sans-serif"><text x="62" y="65" fill="#80C99B" font-family="monospace" font-size="13" letter-spacing="4">CREATIVE TECHNOLOGY / PERSONAL PORTFOLIO</text><text x="58" y="151" fill="#F1FFF5" font-size="66" font-weight="800">RUDHR</text><text x="58" y="218" fill="url(#green)" font-size="66" font-weight="800">AHUJA</text><path d="M62 240H565" stroke="#2A9D59" stroke-width="1.5"/><text x="62" y="275" fill="#E6F7EB" font-size="21" font-weight="700" letter-spacing="1">GAME DEVELOPER  /  AR &amp; VR DEVELOPER</text><text x="62" y="306" fill="#A6CBB3" font-family="monospace" font-size="13" letter-spacing="1">CREATIVE CODING · IMMERSIVE WORLDS · INTERACTIVE EXPERIENCES</text></g>
-<path d="M-220 0H-60L-220 340H-380Z" fill="url(#sweep)"><animateTransform attributeName="transform" type="translate" values="-500 0;1500 0" dur="8s" repeatCount="indefinite"/></path><path d="M62 328H938" stroke="#1D5734"/><circle cx="942" cy="42" r="3" fill="#69F6A1"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></circle>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="t d">
+<title id="t">Rudhr Ahuja — Game Developer, AR/VR Developer and Creative Technologist</title>
+<desc id="d">Emerald futuristic profile banner with full name and two animated horizontal skill and interest ticker lanes moving in opposite directions.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07130D"/><stop offset=".55" stop-color="#0B2115"/><stop offset="1" stop-color="#07110C"/></linearGradient>
+ <linearGradient id="green"><stop stop-color="#75F0A5"/><stop offset=".5" stop-color="#D1FFE0"/><stop offset="1" stop-color="#42C979"/></linearGradient>
+ <linearGradient id="sweep"><stop stop-color="#39F58C" stop-opacity="0"/><stop offset=".5" stop-color="#39F58C" stop-opacity=".18"/><stop offset="1" stop-color="#39F58C" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#9BFFC0" stroke-opacity=".045"/></pattern>
+ <clipPath id="lane1"><rect x="56" y="286" width="888" height="26"/></clipPath><clipPath id="lane2"><rect x="56" y="326" width="888" height="26"/></clipPath>
+ <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="1000" height="390" rx="18" fill="url(#bg)"/><rect width="1000" height="390" rx="18" fill="url(#grid)"/><rect x="1" y="1" width="998" height="388" rx="17" fill="none" stroke="#28794A"/>
+<path d="M22 65V24Q22 18 28 18H70M930 18H972Q978 18 978 24V65M22 325V366Q22 372 28 372H70M930 372H972Q978 372 978 366V325" fill="none" stroke="#53E98D" stroke-width="2"/>
+<ellipse cx="850" cy="170" rx="145" ry="112" fill="#20C968" opacity=".1" filter="url(#blur)"/>
+<path d="M700 0L1000 0V390H790Z" fill="#1C6D3B" opacity=".07"/><g fill="none" stroke="#58E995" stroke-opacity=".16"><path d="M700 0L980 390M780 0L1000 270M700 100L900 390"/><path d="M750 0V390M830 0V390M910 0V390"/></g>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="62" y="59" fill="#80C99B" font-family="monospace" font-size="13" letter-spacing="4">CREATIVE TECHNOLOGY / PERSONAL PORTFOLIO</text>
+ <text x="58" y="145" fill="#F1FFF5" font-size="64" font-weight="800" letter-spacing="1">RUDHR AHUJA</text>
+ <path d="M62 168H565" stroke="#2A9D59" stroke-width="1.5"/>
+ <text x="62" y="204" fill="#E6F7EB" font-size="19" font-weight="700" letter-spacing="1">GAME DEVELOPER  /  AR &amp; VR DEVELOPER</text>
+ <text x="62" y="235" fill="#A6CBB3" font-family="monospace" font-size="12" letter-spacing="1">BUILDING IMMERSIVE WORLDS · INTERACTIVE EXPERIENCES</text>
+ <text x="62" y="270" fill="#75F0A5" font-family="monospace" font-size="10" letter-spacing="2">SKILLS IN MOTION  /  EXPLORING WHAT'S NEXT</text>
+</g>
+<path d="M56 279H944" stroke="#1D5734"/>
+<g clip-path="url(#lane1)" font-family="monospace" font-size="14" font-weight="700" fill="#D1FFE0" letter-spacing="1">
+ <g><text x="0" y="304">UNITY  ·  UNREAL ENGINE  ·  C#  ·  GAMEPLAY SYSTEMS  ·  3D WORLDS  ·  INTERACTIVE DESIGN  ·  </text><text x="1000" y="304">UNITY  ·  UNREAL ENGINE  ·  C#  ·  GAMEPLAY SYSTEMS  ·  3D WORLDS  ·  INTERACTIVE DESIGN  ·  </text><animateTransform attributeName="transform" type="translate" from="0 0" to="-1000 0" dur="19s" repeatCount="indefinite"/></g>
+</g>
+<path d="M56 315H944" stroke="#1D5734"/>
+<g clip-path="url(#lane2)" font-family="monospace" font-size="13" fill="#8FCBA4" letter-spacing="1">
+ <g><text x="-1000" y="344">AR / VR  ·  OPENXR  ·  BLENDER  ·  C++  ·  CREATIVITY  ·  PROTOTYPING  ·  SPATIAL COMPUTING  ·  </text><text x="0" y="344">AR / VR  ·  OPENXR  ·  BLENDER  ·  C++  ·  CREATIVITY  ·  PROTOTYPING  ·  SPATIAL COMPUTING  ·  </text><text x="1000" y="344">AR / VR  ·  OPENXR  ·  BLENDER  ·  C++  ·  CREATIVITY  ·  PROTOTYPING  ·  SPATIAL COMPUTING  ·  </text><animateTransform attributeName="transform" type="translate" from="0 0" to="1000 0" dur="23s" repeatCount="indefinite"/></g>
+</g>
+<path d="M-220 0H-60L-220 390H-380Z" fill="url(#sweep)"><animateTransform attributeName="transform" type="translate" values="-500 0;1500 0" dur="9s" repeatCount="indefinite"/></path>
+<circle cx="942" cy="42" r="3" fill="#69F6A1"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></circle>
 </svg>
