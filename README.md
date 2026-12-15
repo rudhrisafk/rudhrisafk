@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/rudhr-hud.svg" alt="Rudhr Ahuja — Building Beyond the Screen" width="100%"/>
+<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/animated-portal.svg" alt="Rudhr Ahuja — Building Beyond the Screen" width="100%"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-rudhrisafk-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rudhrisafk)
 [![Profile Views](https://komarev.com/ghpvc/?username=rudhrisafk&style=for-the-badge&color=7C3AED)](https://github.com/rudhrisafk)
@@ -10,6 +10,12 @@
 </div>
 
 ## `00 // DEVELOPER HUD`
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=2600&pause=700&color=00E5FF&center=true&vCenter=true&width=720&lines=INITIALIZING+CREATIVE+SYSTEMS...;EXPLORING+IMMERSIVE+REALITIES;BUILDING+INTERACTIVE+EXPERIENCES;THINK+BEYOND+LIMITS." alt="Animated system status"/>
+
+</div>
 
 | MODULE | CURRENT STATE |
 |:--|:--|
@@ -262,20 +268,9 @@ A selection of projects from my GitHub — experiments, coursework and applicati
 
 </div>
 
-## `09 // WHAT I'M EXPLORING`
-
-My current direction is focused on building practical experience across:
-
-- **Immersive technology:** VR interactions, XR development and spatial experiences.
-- **Game development:** Real-time environments, gameplay systems and interactive 3D.
-- **Application development:** Android, web technologies, backend fundamentals and databases.
-- **Creative technology:** Combining visual storytelling, design and engineering.
-
-I prefer learning through hands-on projects, testing ideas and improving through iteration.
-
 ## `11 // CONTRIBUTION ACTIVITY`
 
-A visual snapshot of my GitHub contribution activity.
+A pulse through the work, experiments and commits behind the scenes.
 
 <div align="center">
   <picture>
@@ -296,6 +291,8 @@ Interested in immersive technology, game development, creative engineering and a
 [![GitHub](https://img.shields.io/badge/EXPLORE%20MY%20WORK-181717?style=for-the-badge&logo=github)](https://github.com/rudhrisafk)
 
 **`THINK BEYOND LIMITS // BUILD WITH PURPOSE // KEEP EXPLORING`**
+
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=15&duration=3000&pause=900&color=8A2BE2&center=true&vCenter=true&width=650&lines=CONNECTION+ESTABLISHED.;NEXT+MISSION%3A+MAKE+IT+REAL.;END+OF+TRANSMISSION_" alt="Animated outro"/>
 
 
 </div>
