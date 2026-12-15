@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/animated-portal.svg" alt="Rudhr Ahuja — Building Beyond the Screen" width="100%"/>
+<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/animated-portal.svg" alt="Rudhr  — Building Beyond the Screen" width="100%"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-rudhrisafk-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rudhrisafk)
 [![Profile Views](https://komarev.com/ghpvc/?username=rudhrisafk&style=for-the-badge&color=7C3AED)](https://github.com/rudhrisafk)
@@ -53,7 +53,7 @@ A small visual experiment inspired by neural networks, spatial computing and the
 
 ## `02 // WHO AM I?`
 
-I'm **Rudhr Ahuja**, a technology enthusiast and developer exploring the intersection of immersive technology, game development, 3D creation and software engineering.
+I'm **Rudhr**, a technology enthusiast and developer exploring the intersection of immersive technology, game development, 3D creation and software engineering.
 
 I enjoy turning ambitious ideas into interactive experiences — from virtual environments and game mechanics to applications designed around real-world problems.
 
