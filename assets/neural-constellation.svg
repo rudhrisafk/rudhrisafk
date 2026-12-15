@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#030611"/><stop offset=".55" stop-color="#07152B"/><stop offset="1" stop-color="#17082A"/></linearGradient>
+ <linearGradient id="wire" x2="1"><stop stop-color="#00F5FF"/><stop offset=".55" stop-color="#786BFF"/><stop offset="1" stop-color="#FF4FCB"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#00E5FF" stop-opacity=".28"/><stop offset="1" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+ <filter id="g"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+<g opacity=".16" stroke="#5EDFFF" stroke-width="1">
+<path d="M0 80H1200M0 160H1200M0 240H1200M0 320H1200M0 400H1200M0 480H1200"/>
+<path d="M80 0V520M160 0V520M240 0V520M320 0V520M400 0V520M480 0V520M560 0V520M640 0V520M720 0V520M800 0V520M880 0V520M960 0V520M1040 0V520M1120 0V520"/>
+</g>
+<circle cx="810" cy="260" r="235" fill="url(#halo)"/>
+<g fill="none" stroke="url(#wire)" stroke-width="1.4" opacity=".72">
+<path d="M620 90L760 135L900 75L1040 150L1110 260L1010 380L870 430L730 365L610 430L520 300L620 90"/>
+<path d="M620 90L700 245L760 135L870 250L900 75M700 245L520 300L730 365L870 250L1010 380M700 245L810 260L1040 150M810 260L1110 260L870 430M870 250L1010 380M610 430L700 245M730 365L810 260L870 430"/>
+<path d="M760 135L810 260L900 75M620 90L870 250L1110 260" stroke-dasharray="5 10" opacity=".55"/>
+</g>
+<g fill="none" stroke="#00F5FF" stroke-width="3" filter="url(#g)" stroke-linecap="round">
+<path d="M620 90L760 135L900 75"><animate attributeName="stroke-dasharray" values="0 500;180 500;0 500" dur="3.8s" repeatCount="indefinite"/></path>
+<path d="M520 300L700 245L870 250L1040 150"><animate attributeName="stroke-dasharray" values="0 600;220 600;0 600" dur="4.6s" repeatCount="indefinite"/></path>
+<path d="M610 430L730 365L810 260L1110 260"><animate attributeName="stroke-dasharray" values="0 650;240 650;0 650" dur="5.1s" repeatCount="indefinite"/></path>
+</g>
+<g filter="url(#g)">
+ <g fill="#07152B" stroke="#00F5FF" stroke-width="2">
+  <circle cx="620" cy="90" r="9"/><circle cx="760" cy="135" r="12"/><circle cx="900" cy="75" r="8"/><circle cx="1040" cy="150" r="11"/><circle cx="1110" cy="260" r="8"/><circle cx="1010" cy="380" r="12"/><circle cx="870" cy="430" r="8"/><circle cx="730" cy="365" r="11"/><circle cx="610" cy="430" r="8"/><circle cx="520" cy="300" r="10"/><circle cx="700" cy="245" r="13"/><circle cx="870" cy="250" r="10"/>
+ </g>
+ <g fill="#E9FFFF">
+  <circle cx="620" cy="90" r="3"/><circle cx="760" cy="135" r="4"/><circle cx="900" cy="75" r="3"/><circle cx="1040" cy="150" r="4"/><circle cx="1110" cy="260" r="3"/><circle cx="1010" cy="380" r="4"/><circle cx="870" cy="430" r="3"/><circle cx="730" cy="365" r="4"/><circle cx="610" cy="430" r="3"/><circle cx="520" cy="300" r="4"/><circle cx="700" cy="245" r="5"/><circle cx="870" cy="250" r="4"/>
+ </g>
+ <circle cx="810" cy="260" r="32" fill="#07152B" stroke="#FF4FCB" stroke-width="2"><animate attributeName="r" values="28;38;28" dur="3s" repeatCount="indefinite"/></circle>
+ <circle cx="810" cy="260" r="12" fill="#EFFFFF"><animate attributeName="r" values="8;15;8" dur="3s" repeatCount="indefinite"/></circle>
+</g>
+<g fill="#A9C6E8" font-family="monospace" font-size="11" letter-spacing="2">
+<text x="590" y="55">NODE_01</text><text x="770" y="110">SYNAPSE</text><text x="910" y="55">NODE_03</text><text x="1035" y="125">NODE_04</text><text x="825" y="310" fill="#FF7DDB">CORE // ACTIVE</text>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="68" y="105" fill="#00F5FF" font-size="13" letter-spacing="5">EXPERIMENTAL INTELLIGENCE LAB</text>
+<text x="64" y="190" fill="#F2F6FF" font-size="48" font-weight="800">NEURAL</text>
+<text x="64" y="247" fill="#F2F6FF" font-size="48" font-weight="800">CONSTELLATION<span fill="#00E5FF">.</span></text>
+<path d="M68 276H430" stroke="url(#wire)" stroke-width="2"/>
+<text x="68" y="316" fill="#B8C9E7" font-size="16" letter-spacing="2">A NETWORK OF IDEAS IN MOTION</text>
+<text x="68" y="355" fill="#738BAF" font-size="12" letter-spacing="2">LEARN  /  CONNECT  /  CREATE  /  REPEAT</text>
+<text x="68" y="455" fill="#00F5FF" font-size="11" letter-spacing="3">[ NEURAL ACTIVITY: SIMULATED ]</text>
+</g>
+<rect x="1" y="1" width="1198" height="518" rx="21" fill="none" stroke="#4BEAFF" stroke-opacity=".55"/>
+</svg>
