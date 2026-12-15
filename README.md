@@ -16,7 +16,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/88e3c91119045941c4d49661322dacc99c5312f7/assets/neural-constellation.svg" width="100%" alt="Animated neural constellation — interconnected glowing nodes"/>
+<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/9c28a2c9a4c1c8a5ce8dfbb4726205fc32358005/assets/neural-constellation.svg" width="100%" alt="Animated neural constellation — interconnected glowing nodes"/>
 
 **IDEAS ARE NODES. CURIOSITY IS THE CONNECTION.**
 
