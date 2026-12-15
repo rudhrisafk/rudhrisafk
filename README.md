@@ -1,12 +1,12 @@
 <div align="center">
 
-<table border="0" cellpadding="0" cellspacing="0">
+<table border="1" cellpadding="12" cellspacing="0">
 <tr>
-<td width="190" align="center" valign="middle">
-<img src="https://github.com/rudhrisafk.png" width="154" alt="Rudhr Ahuja profile picture"/>
+<td width="180" align="center" valign="middle">
+<img src="https://github.com/rudhrisafk.png" width="150" alt="Rudhr Ahuja profile picture"/>
 </td>
 <td align="left" valign="middle">
-<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/profile-hero.svg" width="100%" alt="Rudhr — Game Developer and Creative Technologist"/>
+<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/profile-hero.svg" width="100%" alt="Rudhr Ahuja — Game Developer, AR/VR Developer and Creative Technologist"/>
 </td>
 </tr>
 </table>
