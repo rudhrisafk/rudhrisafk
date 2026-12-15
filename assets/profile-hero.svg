@@ -6,7 +6,6 @@
  <linearGradient id="green"><stop stop-color="#75F0A5"/><stop offset=".5" stop-color="#D1FFE0"/><stop offset="1" stop-color="#42C979"/></linearGradient>
  <linearGradient id="sweep"><stop stop-color="#39F58C" stop-opacity="0"/><stop offset=".5" stop-color="#39F58C" stop-opacity=".18"/><stop offset="1" stop-color="#39F58C" stop-opacity="0"/></linearGradient>
  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#9BFFC0" stroke-opacity=".045"/></pattern>
-<clipPath id="portrait"><rect x="760" y="58" width="178" height="178" rx="18"/></clipPath>
 <clipPath id="lane1"><rect x="56" y="286" width="888" height="26"/></clipPath><clipPath id="lane2"><rect x="56" y="326" width="888" height="26"/></clipPath>
  <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
 </defs>
