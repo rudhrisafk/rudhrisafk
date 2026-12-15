@@ -37,6 +37,20 @@ think_beyond_limits(); build_with_purpose(); keep_exploring();
 
 ---
 
+## `01 // NEURAL CONSTELLATION`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/neural-constellation.svg" width="100%" alt="Animated neural constellation — interconnected glowing nodes"/>
+
+**IDEAS ARE NODES. CURIOSITY IS THE CONNECTION.**
+
+</div>
+
+A little visual experiment inspired by neural networks, spatial computing and the way ideas connect. The moving signals are an animated SVG visualization — not a live AI model or real-time data feed.
+
+---
+
 ## `01 // WHO AM I?`
 
 I'm **Rudhr Ahuja**, a technology enthusiast and developer exploring the intersection of immersive technology, game development, 3D creation and software engineering.
