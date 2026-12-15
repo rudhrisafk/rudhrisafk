@@ -1,15 +1,7 @@
 <div align="center">
 
-<table width="100%" border="1" cellpadding="0" cellspacing="0" bgcolor="#07130D">
-<tr><td bgcolor="#07130D">
-<table width="100%" border="0" cellpadding="8" cellspacing="0" bgcolor="#07130D">
-<tr>
-<td width="82%" align="left" valign="middle"><img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/profile-hero.svg" width="100%" alt="Rudhr Ahuja — Game Developer and AR/VR Developer"/></td>
-<td width="18%" align="center" valign="middle"><img src="https://i.ibb.co/rKMLgNbG/968836938613773616.jpg" width="140" alt="Rudhr Ahuja custom profile photo"/></td>
-</tr>
-</table>
-</td></tr>
-</table>
+<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/profile-hero.svg" width="100%" alt="Rudhr Ahuja — Game Developer and AR/VR Developer"/>
+
 
 [![GAME DEVELOPMENT](https://img.shields.io/badge/GAME_DEVELOPMENT-14251B?style=for-the-badge&logo=unity&logoColor=9EFFB8)](https://github.com/rudhrisafk)
 [![AR / VR](https://img.shields.io/badge/AR_/_VR-14251B?style=for-the-badge&logo=oculus&logoColor=9EFFB8)](https://github.com/rudhrisafk)
