@@ -1,46 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/animated-portal.svg" alt="Rudhr Ahuja — Emerald tech interface" width="100%"/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-rudhrisafk-16D968?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rudhrisafk)
-[![Profile Views](https://komarev.com/ghpvc/?username=rudhrisafk&style=for-the-badge&color=087F43)](https://github.com/rudhrisafk)
-
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=600&size=17&duration=2400&pause=650&color=35FF8B&center=true&vCenter=true&width=760&lines=BOOTING+CREATIVE+SYSTEMS...;XR+%2F+GAME+TECH+%2F+IMMERSIVE+WORLDS;TURNING+WILD+IDEAS+INTO+REAL+BUILDS;THINK+BEYOND+LIMITS._" alt="Animated green system status"/>
+<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/animated-portal.svg" alt="Rudhr Ahuja — emerald green creative technology infographic" width="100%"/>
 
 </div>
-
-## `00 // OPERATOR CONSOLE`
-
-<div align="center">
-
-| SYSTEM MODULE | CURRENT DIRECTIVE |
-|:--|:--|
-| **CORE DOMAIN** | AR / VR · XR · Game Development |
-| **CREATIVE ENGINE** | 3D · Editing · Motion · Visual Storytelling |
-| **BUILD PIPELINE** | Software · Android · Web · Interactive Systems |
-| **ACTIVE EXPERIMENTS** | NEUROPLAY · Nangal Seva · Virtuonix |
-
-</div>
-
-```console
-┌─ RUDHR OS // PERSONAL BUILD INTERFACE ──────────────────┐
-│                                                        │
-│  operator   : Rudhr Ahuja                              │
-│  designation: Developer / Creator / XR Explorer        │
-│  directive  : BUILD > SCROLL                            │
-│  mindset    : curiosity.exe  |  purpose.dll             │
-│                                                        │
-│  $ launch --ideas                                       │
-│  [OK] immersive worlds                                  │
-│  [OK] useful applications                               │
-│  [OK] experiments without a template                    │
-│                                                        │
-└────────────────────────────────────────────────────────┘
-```
-
-> **Not here to collect tools. Here to build things with them.**
-
----
 
 ## `01 // NEURAL CONSTELLATION`
 
