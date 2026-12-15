@@ -23,7 +23,7 @@
  <text x="80" y="270" fill="#75F0A5" font-family="monospace" font-size="10" letter-spacing="2">SKILLS IN MOTION  /  EXPLORING WHAT'S NEXT</text>
 </g>
 <rect x="752" y="50" width="194" height="194" rx="22" fill="#17472B" stroke="#75F0A5" stroke-width="2" opacity=".95"/>
-<image href="https://i.ibb.co/rKMLgNbG/968836938613773616.jpg" x="760" y="58" width="178" height="178" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
+<image href="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/968836938613773616.jpg" x="760" y="58" width="178" height="178" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
 <path d="M56 279H944" stroke="#1D5734"/>
 <g clip-path="url(#lane1)" font-family="monospace" font-size="14" font-weight="700" fill="#D1FFE0" letter-spacing="1">
  <g><text x="0" y="304">UNITY  ·  UNREAL ENGINE  ·  C#  ·  GAMEPLAY SYSTEMS  ·  3D WORLDS  ·  INTERACTIVE DESIGN  ·  </text><text x="1000" y="304">UNITY  ·  UNREAL ENGINE  ·  C#  ·  GAMEPLAY SYSTEMS  ·  3D WORLDS  ·  INTERACTIVE DESIGN  ·  </text><animateTransform attributeName="transform" type="translate" from="0 0" to="-1000 0" dur="19s" repeatCount="indefinite"/></g>
