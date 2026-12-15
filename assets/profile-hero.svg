@@ -6,6 +6,7 @@
  <linearGradient id="green"><stop stop-color="#75F0A5"/><stop offset=".5" stop-color="#D1FFE0"/><stop offset="1" stop-color="#42C979"/></linearGradient>
  <linearGradient id="sweep"><stop stop-color="#39F58C" stop-opacity="0"/><stop offset=".5" stop-color="#39F58C" stop-opacity=".18"/><stop offset="1" stop-color="#39F58C" stop-opacity="0"/></linearGradient>
  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#9BFFC0" stroke-opacity=".045"/></pattern>
+<clipPath id="portrait"><rect x="760" y="58" width="178" height="178" rx="18"/></clipPath>
 <clipPath id="lane1"><rect x="56" y="286" width="888" height="26"/></clipPath><clipPath id="lane2"><rect x="56" y="326" width="888" height="26"/></clipPath>
  <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
 </defs>
@@ -15,12 +16,14 @@
 <path d="M700 0L1000 0V390H790Z" fill="#1C6D3B" opacity=".07"/><g fill="none" stroke="#58E995" stroke-opacity=".16"><path d="M700 0L980 390M780 0L1000 270M700 100L900 390"/><path d="M750 0V390M830 0V390M910 0V390"/></g>
 <g font-family="Arial,Helvetica,sans-serif">
  <text x="80" y="59" fill="#80C99B" font-family="monospace" font-size="13" letter-spacing="4">CREATIVE TECHNOLOGY / PERSONAL PORTFOLIO</text>
- <text x="76" y="145" fill="#F1FFF5" font-size="64" font-weight="800" letter-spacing="1">RUDHR AHUJA</text>
- <path d="M76 168H650" stroke="#2A9D59" stroke-width="1.5"/>
+ <text x="76" y="145" fill="#F1FFF5" font-size="58" font-weight="800" letter-spacing="1">RUDHR AHUJA</text>
+ <path d="M76 168H700" stroke="#2A9D59" stroke-width="1.5"/>
  <text x="80" y="204" fill="#E6F7EB" font-size="19" font-weight="700" letter-spacing="1">GAME DEVELOPER  /  AR &amp; VR DEVELOPER</text>
  <text x="80" y="235" fill="#A6CBB3" font-family="monospace" font-size="12" letter-spacing="1">BUILDING IMMERSIVE WORLDS · INTERACTIVE EXPERIENCES</text>
  <text x="80" y="270" fill="#75F0A5" font-family="monospace" font-size="10" letter-spacing="2">SKILLS IN MOTION  /  EXPLORING WHAT'S NEXT</text>
 </g>
+<rect x="752" y="50" width="194" height="194" rx="22" fill="#17472B" stroke="#75F0A5" stroke-width="2" opacity=".95"/>
+<image href="https://i.ibb.co/rKMLgNbG/968836938613773616.jpg" x="760" y="58" width="178" height="178" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
 <path d="M56 279H944" stroke="#1D5734"/>
 <g clip-path="url(#lane1)" font-family="monospace" font-size="14" font-weight="700" fill="#D1FFE0" letter-spacing="1">
  <g><text x="0" y="304">UNITY  ·  UNREAL ENGINE  ·  C#  ·  GAMEPLAY SYSTEMS  ·  3D WORLDS  ·  INTERACTIVE DESIGN  ·  </text><text x="1000" y="304">UNITY  ·  UNREAL ENGINE  ·  C#  ·  GAMEPLAY SYSTEMS  ·  3D WORLDS  ·  INTERACTIVE DESIGN  ·  </text><animateTransform attributeName="transform" type="translate" from="0 0" to="-1000 0" dur="19s" repeatCount="indefinite"/></g>
