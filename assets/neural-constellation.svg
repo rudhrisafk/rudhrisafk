@@ -21,12 +21,12 @@
 </g>
 <!-- six project streams converge through six of the sixteen radial nodes and continue into the exact core centre -->
 <g fill="none" stroke="#39ed86" stroke-width="2.2" stroke-opacity=".62" stroke-dasharray="2 9" stroke-linecap="round" filter="url(#glow)">
- <path d="M438 292 C500 292 630 370 723.6 406.6 L792.9 475.9 L824 507"/>
- <path d="M438 507 C510 507 600 507 682 507 L780 507 L824 507"/>
- <path d="M438 721 C500 721 630 644 723.6 607.4 L792.9 538.1 L824 507"/>
- <path d="M1210 292 C1148 292 1018 370 924.4 406.6 L855.1 475.9 L824 507"/>
- <path d="M1210 507 C1138 507 1048 507 966 507 L868 507 L824 507"/>
- <path d="M1210 721 C1148 721 1018 644 924.4 607.4 L855.1 538.1 L824 507"/>
+ <path d="M438 292 C500 292 630 461.4 732.8 415.8 L795.7 478.7 L824 507"/>
+ <path d="M438 507 C500 507 630 507 670 507 L776.3 507 L824 507"/>
+ <path d="M438 721 C500 721 630 554.4 729.2 601.8 L794.6 536.4 L824 507"/>
+ <path d="M1210 292 C1148 292 1018 460.4 917.3 413.7 L852.9 478.1 L824 507"/>
+ <path d="M1210 507 C1148 507 1018 507 975 507 L870.8 507 L824 507"/>
+ <path d="M1210 721 C1148 721 1018 551.5 913.1 596.1 L851.6 534.6 L824 507"/>
 </g>
 <!-- central network: wires first, every node is above the wires -->
 <g transform="translate(824 507)">
@@ -35,58 +35,74 @@
 <rect x="-112" y="-265" width="224" height="38" rx="19" fill="#00391c" stroke="#2cff85" stroke-width="2" filter="url(#glow)"/><text x="0" y="-240" text-anchor="middle" fill="#eafff1" font-family="monospace" font-size="14" letter-spacing="3">NEURAL NETWORK</text>
 <!-- sixteen connected outer nodes: a polygon ring plus straight spokes into the central core -->
 <g fill="none" stroke="#a8ffc9" stroke-width="1.25" stroke-opacity=".38" stroke-linecap="round">
- <path d="M0 -142L54.3 -131.2"/>
-<path d="M54.3 -131.2L100.4 -100.4"/>
-<path d="M100.4 -100.4L131.2 -54.3"/>
-<path d="M131.2 -54.3L142 0"/>
-<path d="M142 0L131.2 54.3"/>
-<path d="M131.2 54.3L100.4 100.4"/>
-<path d="M100.4 100.4L54.3 131.2"/>
-<path d="M54.3 131.2L0 142"/>
-<path d="M0 142L-54.3 131.2"/>
-<path d="M-54.3 131.2L-100.4 100.4"/>
-<path d="M-100.4 100.4L-131.2 54.3"/>
-<path d="M-131.2 54.3L-142 0"/>
-<path d="M-142 0L-131.2 -54.3"/>
-<path d="M-131.2 -54.3L-100.4 -100.4"/>
-<path d="M-100.4 -100.4L-54.3 -131.2"/>
-<path d="M-54.3 -131.2L0 -142"/>
- <path d="M0 -142L0 -44"/>
-<path d="M54.3 -131.2L16.8 -40.7"/>
-<path d="M100.4 -100.4L31.1 -31.1"/>
-<path d="M131.2 -54.3L40.7 -16.8"/>
-<path d="M142 0L44 0"/>
-<path d="M131.2 54.3L40.7 16.8"/>
-<path d="M100.4 100.4L31.1 31.1"/>
-<path d="M54.3 131.2L16.8 40.7"/>
-<path d="M0 142L0 44"/>
-<path d="M-54.3 131.2L-16.8 40.7"/>
-<path d="M-100.4 100.4L-31.1 31.1"/>
-<path d="M-131.2 54.3L-40.7 16.8"/>
-<path d="M-142 0L-44 0"/>
-<path d="M-131.2 -54.3L-40.7 -16.8"/>
-<path d="M-100.4 -100.4L-31.1 -31.1"/>
-<path d="M-54.3 -131.2L-16.8 -40.7"/>
+<path d="M0 -142L70.4 -170"/>
+<path d="M70.4 -170L93.3 -93.3"/>
+<path d="M93.3 -93.3L189.4 -78.5"/>
+<path d="M189.4 -78.5L151 0"/>
+<path d="M151 0L164.5 68.1"/>
+<path d="M164.5 68.1L89.1 89.1"/>
+<path d="M89.1 89.1L75.8 182.9"/>
+<path d="M75.8 182.9L0 145"/>
+<path d="M0 145L-71.9 173.7"/>
+<path d="M-71.9 173.7L-94.8 94.8"/>
+<path d="M-94.8 94.8L-191.2 79.2"/>
+<path d="M-191.2 79.2L-154 0"/>
+<path d="M-154 0L-162.6 -67.4"/>
+<path d="M-162.6 -67.4L-91.2 -91.2"/>
+<path d="M-91.2 -91.2L-74.2 -179.2"/>
+<path d="M-74.2 -179.2L0 -142"/>
+<path d="M0 -142L151 0"/>
+<path d="M70.4 -170L164.5 68.1"/>
+<path d="M93.3 -93.3L89.1 89.1"/>
+<path d="M189.4 -78.5L75.8 182.9"/>
+<path d="M151 0L0 145"/>
+<path d="M164.5 68.1L-71.9 173.7"/>
+<path d="M89.1 89.1L-94.8 94.8"/>
+<path d="M75.8 182.9L-191.2 79.2"/>
+<path d="M0 145L-154 0"/>
+<path d="M-71.9 173.7L-162.6 -67.4"/>
+<path d="M-94.8 94.8L-91.2 -91.2"/>
+<path d="M-191.2 79.2L-74.2 -179.2"/>
+<path d="M-154 0L0 -142"/>
+<path d="M-162.6 -67.4L70.4 -170"/>
+<path d="M-91.2 -91.2L93.3 -93.3"/>
+<path d="M-74.2 -179.2L189.4 -78.5"/>
+<path d="M0 -142L0 -44"/>
+<path d="M70.4 -170L21.8 -52.7"/>
+<path d="M93.3 -93.3L28.9 -28.9"/>
+<path d="M189.4 -78.5L58.7 -24.3"/>
+<path d="M151 0L46.8 0"/>
+<path d="M164.5 68.1L51 21.1"/>
+<path d="M89.1 89.1L27.6 27.6"/>
+<path d="M75.8 182.9L23.5 56.7"/>
+<path d="M0 145L0 45"/>
+<path d="M-71.9 173.7L-22.3 53.8"/>
+<path d="M-94.8 94.8L-29.4 29.4"/>
+<path d="M-191.2 79.2L-59.3 24.6"/>
+<path d="M-154 0L-47.7 0"/>
+<path d="M-162.6 -67.4L-50.4 -20.9"/>
+<path d="M-91.2 -91.2L-28.3 -28.3"/>
+<path d="M-74.2 -179.2L-23 -55.6"/>
 </g>
-<g fill="#063b20" stroke="#9bffc0" stroke-width="1.7" stroke-opacity=".82"><circle cx="0" cy="-142" r="7.2"/><circle cx="54.3" cy="-131.2" r="7.2"/><circle cx="100.4" cy="-100.4" r="7.2"/><circle cx="131.2" cy="-54.3" r="7.2"/><circle cx="142" cy="0" r="7.2"/><circle cx="131.2" cy="54.3" r="7.2"/><circle cx="100.4" cy="100.4" r="7.2"/><circle cx="54.3" cy="131.2" r="7.2"/><circle cx="0" cy="142" r="7.2"/><circle cx="-54.3" cy="131.2" r="7.2"/><circle cx="-100.4" cy="100.4" r="7.2"/><circle cx="-131.2" cy="54.3" r="7.2"/><circle cx="-142" cy="0" r="7.2"/><circle cx="-131.2" cy="-54.3" r="7.2"/><circle cx="-100.4" cy="-100.4" r="7.2"/><circle cx="-54.3" cy="-131.2" r="7.2"/></g>
-<g fill="#c4ffda" opacity=".9"><circle cx="0" cy="-142" r="2.4"/><circle cx="54.3" cy="-131.2" r="2.4"/><circle cx="100.4" cy="-100.4" r="2.4"/><circle cx="131.2" cy="-54.3" r="2.4"/><circle cx="142" cy="0" r="2.4"/><circle cx="131.2" cy="54.3" r="2.4"/><circle cx="100.4" cy="100.4" r="2.4"/><circle cx="54.3" cy="131.2" r="2.4"/><circle cx="0" cy="142" r="2.4"/><circle cx="-54.3" cy="131.2" r="2.4"/><circle cx="-100.4" cy="100.4" r="2.4"/><circle cx="-131.2" cy="54.3" r="2.4"/><circle cx="-142" cy="0" r="2.4"/><circle cx="-131.2" cy="-54.3" r="2.4"/><circle cx="-100.4" cy="-100.4" r="2.4"/><circle cx="-54.3" cy="-131.2" r="2.4"/></g>
+<g fill="#063b20" stroke="#9bffc0" stroke-width="1.7" stroke-opacity=".82"><circle cx="0" cy="-142" r="7.2"/><circle cx="70.4" cy="-170" r="5.2"/><circle cx="93.3" cy="-93.3" r="8.8"/><circle cx="189.4" cy="-78.5" r="6"/><circle cx="151" cy="0" r="10.2"/><circle cx="164.5" cy="68.1" r="5.8"/><circle cx="89.1" cy="89.1" r="8"/><circle cx="75.8" cy="182.9" r="4.8"/><circle cx="0" cy="145" r="9.4"/><circle cx="-71.9" cy="173.7" r="6.4"/><circle cx="-94.8" cy="94.8" r="11"/><circle cx="-191.2" cy="79.2" r="5.4"/><circle cx="-154" cy="0" r="7.8"/><circle cx="-162.6" cy="-67.4" r="4.6"/><circle cx="-91.2" cy="-91.2" r="9.8"/><circle cx="-74.2" cy="-179.2" r="6.8"/></g>
+<g fill="#c4ffda" opacity=".9"><circle cx="0" cy="-142" r="2.4"/><circle cx="70.4" cy="-170" r="1.8"/><circle cx="93.3" cy="-93.3" r="3"/><circle cx="189.4" cy="-78.5" r="2"/><circle cx="151" cy="0" r="3.5"/><circle cx="164.5" cy="68.1" r="2"/><circle cx="89.1" cy="89.1" r="2.7"/><circle cx="75.8" cy="182.9" r="1.8"/><circle cx="0" cy="145" r="3.2"/><circle cx="-71.9" cy="173.7" r="2.2"/><circle cx="-94.8" cy="94.8" r="3.7"/><circle cx="-191.2" cy="79.2" r="1.8"/><circle cx="-154" cy="0" r="2.7"/><circle cx="-162.6" cy="-67.4" r="1.8"/><circle cx="-91.2" cy="-91.2" r="3.3"/><circle cx="-74.2" cy="-179.2" r="2.3"/></g>
 <circle r="54" fill="url(#core)" opacity=".72"></circle><circle r="25" fill="#063b20" stroke="#83ffb5" stroke-width="2" stroke-opacity=".82"></circle><circle r="8" fill="#eafff1"/><circle r="42" fill="none" stroke="#9bffc0" stroke-width="1.2" stroke-opacity=".48"></circle>
 <g fill="#7fc69c" font-family="monospace" font-size="12" letter-spacing="2"><text x="-255" y="207">INPUT</text><text x="-62" y="225">HIDDEN LAYERS</text><text x="202" y="207">OUTPUT</text></g>
 </g>
 <!-- animated project signals pass through their outer node, follow its spoke, and meet at the core -->
 <g fill="#effff4" filter="url(#glow)">
- <circle r="4"><animateMotion dur="4.1" repeatCount="indefinite" path="M438 292 C500 292 630 370 723.6 406.6 L792.9 475.9 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4.1" begin="-1.1" repeatCount="indefinite" path="M438 292 C500 292 630 370 723.6 406.6 L792.9 475.9 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4.4" repeatCount="indefinite" path="M438 507 C510 507 600 507 682 507 L780 507 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4.4" begin="-1.4" repeatCount="indefinite" path="M438 507 C510 507 600 507 682 507 L780 507 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4.2" repeatCount="indefinite" path="M438 721 C500 721 630 644 723.6 607.4 L792.9 538.1 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4.2" begin="-1.2" repeatCount="indefinite" path="M438 721 C500 721 630 644 723.6 607.4 L792.9 538.1 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4.1" repeatCount="indefinite" path="M1210 292 C1148 292 1018 370 924.4 406.6 L855.1 475.9 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4.1" begin="-1.3" repeatCount="indefinite" path="M1210 292 C1148 292 1018 370 924.4 406.6 L855.1 475.9 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4.4" repeatCount="indefinite" path="M1210 507 C1138 507 1048 507 966 507 L868 507 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4.4" begin="-1.5" repeatCount="indefinite" path="M1210 507 C1138 507 1048 507 966 507 L868 507 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4.2" repeatCount="indefinite" path="M1210 721 C1148 721 1018 644 924.4 607.4 L855.1 538.1 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4.2" begin="-1.2" repeatCount="indefinite" path="M1210 721 C1148 721 1018 644 924.4 607.4 L855.1 538.1 L824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.1" repeatCount="indefinite" path="M438 292 C500 292 630 461.4 732.8 415.8 L795.7 478.7 L824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.1" begin="-1.1" repeatCount="indefinite" path="M438 292 C500 292 630 461.4 732.8 415.8 L795.7 478.7 L824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.4" repeatCount="indefinite" path="M438 507 C500 507 630 507 670 507 L776.3 507 L824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.4" begin="-1.4" repeatCount="indefinite" path="M438 507 C500 507 630 507 670 507 L776.3 507 L824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.2" repeatCount="indefinite" path="M438 721 C500 721 630 554.4 729.2 601.8 L794.6 536.4 L824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.2" begin="-1.2" repeatCount="indefinite" path="M438 721 C500 721 630 554.4 729.2 601.8 L794.6 536.4 L824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.1" repeatCount="indefinite" path="M1210 292 C1148 292 1018 460.4 917.3 413.7 L852.9 478.1 L824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.1" begin="-1.3" repeatCount="indefinite" path="M1210 292 C1148 292 1018 460.4 917.3 413.7 L852.9 478.1 L824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.4" repeatCount="indefinite" path="M1210 507 C1148 507 1018 507 975 507 L870.8 507 L824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.4" begin="-1.5" repeatCount="indefinite" path="M1210 507 C1148 507 1018 507 975 507 L870.8 507 L824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.2" repeatCount="indefinite" path="M1210 721 C1148 721 1018 551.5 913.1 596.1 L851.6 534.6 L824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.2" begin="-1.2" repeatCount="indefinite" path="M1210 721 C1148 721 1018 551.5 913.1 596.1 L851.6 534.6 L824 507"/></circle>
 </g>
 <g font-family="monospace" fill="#79b993" font-size="12" letter-spacing="3"><text x="55" y="886">● MODEL TRAINING</text><text x="1592" y="886" text-anchor="end">LOSS DOWN / ACCURACY UP</text></g>
 <rect x="630" y="886" width="388" height="7" rx="4" fill="#063b20" stroke="#176a3a"/><defs><clipPath id="trackClip"><rect x="630" y="886" width="388" height="7" rx="4"/></clipPath></defs><g clip-path="url(#trackClip)"><rect x="556" y="886" width="74" height="7" rx="4" fill="#25ff86" filter="url(#glow)"><animate attributeName="x" values="556;1018" calcMode="linear" dur="2.8s" repeatCount="indefinite"/></rect></g>
