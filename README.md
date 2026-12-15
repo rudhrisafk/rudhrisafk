@@ -47,11 +47,11 @@ think_beyond_limits(); build_with_purpose(); keep_exploring();
 
 </div>
 
-A little visual experiment inspired by neural networks, spatial computing and the way ideas connect. The moving signals are an animated SVG visualization — not a live AI model or real-time data feed.
+A small visual experiment inspired by neural networks, spatial computing and the way ideas connect. The moving signals are an animated SVG visualization — not a live AI model or real-time data feed.
 
 ---
 
-## `01 // WHO AM I?`
+## `02 // WHO AM I?`
 
 I'm **Rudhr Ahuja**, a technology enthusiast and developer exploring the intersection of immersive technology, game development, 3D creation and software engineering.
 
@@ -62,7 +62,7 @@ I enjoy turning ambitious ideas into interactive experiences — from virtual en
 - 🧠 Interested in AI-assisted workflows and emerging technology.
 - 🛠️ Learning by building, experimenting and solving problems.
 
-## `02 // ACTIVE MISSIONS`
+## `03 // ACTIVE MISSIONS`
 
 | Project | Objective |
 |:--|:--|
@@ -70,13 +70,12 @@ I enjoy turning ambitious ideas into interactive experiences — from virtual en
 | **Nangal Seva** | Hyperlocal community platform connecting people, local services and civic concerns. |
 | **Experimental Lab** | Prototypes across XR, game development and creative technology. |
 
-## `03 // EXPERIENCE & LEADERSHIP`
+## `04 // EXPERIENCE & LEADERSHIP`
 
-- **Samsung** — Worked with Samsung.
 - **Virtuonix · Chandigarh University** — Joint Secretary; contributing to an AR/VR, gaming and emerging-technology community.
 - **Gamethon / AI Fest** — Runner-up.
 
-## `04 // ACHIEVEMENTS & RECOGNITION`
+## `05 // ACHIEVEMENTS & RECOGNITION`
 
 <div align="center">
 
@@ -100,7 +99,7 @@ I enjoy turning ambitious ideas into interactive experiences — from virtual en
 
 <sub>Milestones reflect experiences and projects — not automated or self-assigned skill rankings.</sub>
 
-## `04.1 // SKILL MATRIX`
+## `06 // SKILL MATRIX`
 
 A quick overview of the technology areas I work with and explore. These are areas of experience and learning, not proficiency ratings.
 
@@ -112,7 +111,7 @@ A quick overview of the technology areas I work with and explore. These are area
 | **3D & Creative** | Blender · Maya · 3ds Max · Cinema 4D · ZBrush · Photoshop · Premiere Pro · After Effects · DaVinci Resolve · Figma |
 | **Engineering Workflow** | Git · GitHub · GitLab · GitHub Actions · VS Code · Visual Studio · Debugging · Testing |
 
-## `05 // TECH ARSENAL`
+## `07 // TECH ARSENAL`
 
 <details open>
 <summary><b>⌁ Programming languages & web foundations</b></summary>
@@ -217,7 +216,7 @@ Figma UI Design · UI/UX Design · Wireframing · Prototyping · Adobe Photoshop
 Git · GitHub · GitLab · VS Code · Visual Studio · Android Studio · Windows · PowerShell · GitHub Actions · Unit Testing · Debugging · DNS · System Design · Software Architecture
 </details>
 
-## `06 // CURRENTLY LEARNING`
+## `08 // CURRENTLY LEARNING`
 
 > Current focus — actively improving these skills:
 
@@ -227,7 +226,7 @@ Git · GitHub · GitLab · VS Code · Visual Studio · Android Studio · Windows
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Data Structures](https://img.shields.io/badge/Data%20Structures-8A2BE2?style=flat-square)
 
-## `07 // BEYOND THE CODE`
+## `09 // BEYOND THE CODE`
 
 I enjoy working where technology meets creativity and real-world impact.
 
@@ -238,7 +237,7 @@ I enjoy working where technology meets creativity and real-world impact.
 
 **Core mindset:** Problem Solving · Curiosity · Experimentation · Visual Thinking · Continuous Learning · Prompt Engineering
 
-## `08 // FEATURED BUILDS`
+## `10 // FEATURED BUILDS`
 
 A selection of projects from my GitHub — experiments, coursework and applications built while exploring different areas of software development.
 
@@ -263,7 +262,7 @@ A selection of projects from my GitHub — experiments, coursework and applicati
 
 > Project concepts are labelled separately from public repositories so visitors can distinguish active ideas from published code.
 
-## `09 // CURRENT FOCUS`
+## `11 // CURRENT FOCUS`
 
 - **Immersive technology:** VR interactions, XR development, spatial experiences and hand tracking.
 - **Game development:** Real-time environments, gameplay systems, animation and interactive 3D.
@@ -271,7 +270,7 @@ A selection of projects from my GitHub — experiments, coursework and applicati
 - **Creative technology:** Visual storytelling, editing, motion graphics and design.
 - **Engineering foundations:** Strengthening JavaScript ES6+, Node.js, Flutter, PowerShell and data structures.
 
-## `10 // GITHUB ANALYTICS`
+## `12 // GITHUB ANALYTICS`
 
 <div align="center">
 
@@ -282,7 +281,7 @@ A selection of projects from my GitHub — experiments, coursework and applicati
 
 </div>
 
-## `11 // CONTRIBUTION ACTIVITY`
+## `13 // CONTRIBUTION ACTIVITY`
 
 A pulse through the work, experiments and commits behind the scenes.
 
@@ -294,7 +293,7 @@ A pulse through the work, experiments and commits behind the scenes.
   </picture>
 </div>
 
-## `12 // ESTABLISH CONNECTION`
+## `14 // ESTABLISH CONNECTION`
 
 Interested in immersive technology, game development, creative engineering and ambitious ideas.
 
