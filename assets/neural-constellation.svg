@@ -65,5 +65,5 @@
  <circle r="4"><animateMotion dur="4.2s" begin="-1.2s" repeatCount="indefinite" path="M1210 721 C1148 721 1146 664 1100 664 S1068 641 1058 620 C998 590 908 540 824 507"/></circle>
 </g>
 <g font-family="monospace" fill="#79b993" font-size="12" letter-spacing="3"><text x="55" y="886">● MODEL TRAINING</text><text x="1592" y="886" text-anchor="end">LOSS DOWN / ACCURACY UP</text></g>
-<rect x="630" y="886" width="388" height="7" rx="4" fill="#063b20" stroke="#176a3a"/><rect x="630" y="886" width="74" height="7" rx="4" fill="#25ff86" filter="url(#glow)"><animate attributeName="x" values="630;944;630" dur="3.2s" repeatCount="indefinite"/></rect>
+<rect x="630" y="886" width="388" height="7" rx="4" fill="#063b20" stroke="#176a3a"/><rect x="630" y="886" width="74" height="7" rx="4" fill="#25ff86" filter="url(#glow)"><animate attributeName="x" values="630;944;630" keyTimes="0;0.99;1" calcMode="linear" dur="3.2s" repeatCount="indefinite"/></rect>
 </svg>
