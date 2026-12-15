@@ -36,8 +36,8 @@
 </g>
 <!-- central network: wires first, every node is above the wires -->
 <g transform="translate(824 507)">
-<circle r="275" fill="#00e86b" opacity=".045"/><circle r="270" fill="none" stroke="#24e878" stroke-opacity=".6" stroke-dasharray="3 12"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="80s" repeatCount="indefinite"/></circle><circle r="238" fill="none" stroke="#25e878" stroke-opacity=".25"/><circle r="210" fill="none" stroke="#25e878" stroke-opacity=".22" stroke-dasharray="2 8"/>
-<ellipse rx="250" ry="104" fill="none" stroke="#1ba95a" stroke-opacity=".5" transform="rotate(28)"><animateTransform attributeName="transform" additive="sum" type="rotate" from="0" to="360" dur="54s" repeatCount="indefinite"/></ellipse><ellipse rx="238" ry="118" fill="none" stroke="#1ba95a" stroke-opacity=".4" transform="rotate(-42)"/>
+<circle r="275" fill="#00e86b" opacity=".045"/><circle r="270" fill="none" stroke="#24e878" stroke-opacity=".6" stroke-dasharray="3 12"></circle><circle r="238" fill="none" stroke="#25e878" stroke-opacity=".25"/><circle r="210" fill="none" stroke="#25e878" stroke-opacity=".22" stroke-dasharray="2 8"/>
+<ellipse rx="250" ry="104" fill="none" stroke="#1ba95a" stroke-opacity=".5" transform="rotate(28)"></ellipse><ellipse rx="238" ry="118" fill="none" stroke="#1ba95a" stroke-opacity=".4" transform="rotate(-42)"/>
 <rect x="-112" y="-265" width="224" height="38" rx="19" fill="#00391c" stroke="#2cff85" stroke-width="2" filter="url(#glow)"/><text x="0" y="-240" text-anchor="middle" fill="#eafff1" font-family="monospace" font-size="14" letter-spacing="3">NEURAL NETWORK</text>
 <g fill="none" stroke="#39ed86" stroke-width="1" opacity=".3"><path d="M-230 -140L-115 -158L0 -165L115 -158L230 -140L-230 -45L-115 -45L0 -45L115 -45L230 -45L-230 45L-115 45L0 45L115 45L230 45L-230 140L-115 158L0 165L115 158L230 140"/><path d="M-230 -140L-115 -45L0 45L115 158M-115 -158L-115 -45L-115 45L-115 158M0 -165L0 -45L0 45L0 165M115 -158L115 -45L115 45L115 158M230 -140L115 -45L0 45L-115 158"/><path d="M-230 -140L-115 45L0 -165L115 45L230 -140M-230 -45L-115 158L0 -45L115 158L230 -45M-230 140L-115 -158L0 45L115 -158L230 140M-230 -140L0 165L230 -140M230 140L0 -165L-230 140M-230 -45L230 45M-230 45L230 -45"/></g>
 <!-- moving signal dots replace the old animated tracing lines -->
@@ -56,5 +56,5 @@
 <g fill="#7fc69c" font-family="monospace" font-size="12" letter-spacing="2"><text x="-255" y="207">INPUT</text><text x="-62" y="225">HIDDEN LAYERS</text><text x="202" y="207">OUTPUT</text></g>
 </g>
 <g font-family="monospace" fill="#79b993" font-size="12" letter-spacing="3"><text x="55" y="886">● MODEL TRAINING</text><text x="1592" y="886" text-anchor="end">LOSS DOWN / ACCURACY UP</text></g>
-<rect x="630" y="886" width="388" height="7" rx="4" fill="#063b20" stroke="#176a3a"/><rect x="630" y="886" width="74" height="7" rx="4" fill="#25ff86" filter="url(#glow)"><animate attributeName="x" values="630;944;630" dur="5.5s" repeatCount="indefinite"/></rect>
+<rect x="630" y="886" width="388" height="7" rx="4" fill="#063b20" stroke="#176a3a"/><rect x="630" y="886" width="74" height="7" rx="4" fill="#25ff86" filter="url(#glow)"></rect>
 </svg>
