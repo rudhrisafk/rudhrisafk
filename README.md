@@ -218,27 +218,47 @@ I enjoy working where technology meets creativity and real-world impact.
 
 **Core mindset:** Problem Solving · Curiosity · Experimentation · Visual Thinking · Continuous Learning · Prompt Engineering
 
-## `08 // PROJECT SPOTLIGHT`
+## `08 // FEATURED BUILDS`
 
-A few repositories and builds from my GitHub:
-
-- [**Numero**](https://github.com/rudhrisafk/Numero) — A numerology-focused application project.
-- [**Nangal Seva**](https://github.com/rudhrisafk/nagal-seva) — A community-focused digital platform concept.
-- [**Dice Rolling Simulator**](https://github.com/rudhrisafk/Dice-Rolling-Simulator) — A small programming project.
-- [**Infix to Postfix Converter**](https://github.com/rudhrisafk/infix-to-postfix-converter) — A data-structures and expression-conversion project.
-
-### PROJECT UNIVERSE
-
-| PROJECT | ORBIT | WHAT IT'S ABOUT |
-|:--|:--|:--|
-| **NEUROPLAY** | 🧠 **XR / Health Tech** | A VR neurorehabilitation concept exploring interactive recovery experiences. |
-| **Nangal Seva** | 🌐 **Community Tech** | A hyperlocal platform concept connecting residents, local services and civic concerns. |
-| **Numero** | 🔢 **Application Development** | A numerology-focused app project. |
-| **XR Experimental Lab** | 🥽 **Immersive Tech** | Prototypes exploring interactive 3D worlds, game systems and spatial experiences. |
+A selection of projects from my GitHub — experiments, coursework and applications built while exploring different areas of software development.
 
 <div align="center">
 
-**ONE CORE: BUILD · EXPERIMENT · ITERATE**
+| PROJECT | DOMAIN | OVERVIEW |
+|:--|:--|:--|
+| [**Numero / Kundli Milan**](https://github.com/rudhrisafk/Numero) | Web · TypeScript | A Vedic Kundli matching application with Ashtakoot Guna Milan, reports and supporting astrology calculations. |
+| [**Personal Weight Tracker**](https://github.com/rudhrisafk/rudhrBCV20005) | C++ · File Handling | A console-based tracker with saved entries, history, statistics and progress views. |
+| [**Infix to Postfix Converter**](https://github.com/rudhrisafk/infix-to-postfix-converter) | C · Data Structures | Expression conversion using stack operations and operator precedence. |
+| [**Dice Rolling Simulator**](https://github.com/rudhrisafk/Dice-Rolling-Simulator) | C · Programming Fundamentals | A simple interactive command-line dice simulator. |
+
+</div>
+
+### IN DEVELOPMENT / CONCEPTS
+
+| PROJECT | DIRECTION |
+|:--|:--|
+| **NEUROPLAY** | VR neurorehabilitation concept exploring immersive, interaction-led experiences. |
+| **Nangal Seva** | Hyperlocal community platform concept for local services and civic concerns. |
+| **XR Experimental Lab** | Exploring real-time 3D, immersive interaction and game systems. |
+
+> Project concepts are labelled separately from public repositories so visitors can distinguish active ideas from published code.
+
+## `09 // CURRENT FOCUS`
+
+- **Immersive technology:** VR interactions, XR development, spatial experiences and hand tracking.
+- **Game development:** Real-time environments, gameplay systems, animation and interactive 3D.
+- **Application development:** Android, web technologies, backend fundamentals and databases.
+- **Creative technology:** Visual storytelling, editing, motion graphics and design.
+- **Engineering foundations:** Strengthening JavaScript ES6+, Node.js, Flutter, PowerShell and data structures.
+
+## `10 // GITHUB ANALYTICS`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rudhrisafk&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=8A2BE2&text_color=FFFFFF" alt="GitHub profile statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudhrisafk&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=FFFFFF" alt="Most used languages"/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=rudhrisafk&theme=tokyonight&hide_border=true&background=050816&ring=00E5FF&fire=8A2BE2" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -253,7 +273,7 @@ My current direction is focused on building practical experience across:
 
 I prefer learning through hands-on projects, testing ideas and improving through iteration.
 
-## `10 // CONTRIBUTION ACTIVITY`
+## `11 // CONTRIBUTION ACTIVITY`
 
 A visual snapshot of my GitHub contribution activity.
 
@@ -265,7 +285,7 @@ A visual snapshot of my GitHub contribution activity.
   </picture>
 </div>
 
-## `11 // ESTABLISH CONNECTION`
+## `12 // ESTABLISH CONNECTION`
 
 Interested in immersive technology, game development, creative engineering and ambitious ideas.
 
