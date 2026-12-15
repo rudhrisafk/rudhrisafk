@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/profile-hero.svg" width="100%" alt="Rudhr Ahuja — Game Developer and AR/VR Developer"/>
+<img src="https://raw.githubusercontent.com/rudhrisafk/rudhrisafk/main/assets/profile-hero.svg" width="100%" alt="Rudhr — Game Developer and AR/VR Developer"/>
 
 
 [![GAME DEVELOPMENT](https://img.shields.io/badge/GAME_DEVELOPMENT-14251B?style=for-the-badge&logo=unity&logoColor=9EFFB8)](https://github.com/rudhrisafk)
