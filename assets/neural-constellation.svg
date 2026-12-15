@@ -19,20 +19,14 @@
 <g transform="translate(1210 412)"><rect width="387" height="190" rx="15" fill="url(#card)" stroke="#287d4a"/><path d="M22 2H365" stroke="#31ff88" stroke-width="4" filter="url(#glow)"/><text x="22" y="33" fill="#75b58d" font-family="monospace" font-size="12" letter-spacing="3">COMMUNITY TECH PROJECT</text><text x="22" y="66" fill="#f0fff5" font-size="24" font-weight="700">NANGAL SEVA</text><path d="M22 82H244" stroke="#1d7445"/><g fill="#e0f8e8" font-size="19"><text x="22" y="113">• Hyperlocal services</text><text x="22" y="144">• Civic issue reporting</text><text x="22" y="175">• Firebase and AI assistant</text></g><g transform="translate(320 104)" fill="none" stroke="#2cff85" stroke-width="2"><path d="M-34 -5L0 -34L34 -5V31H-34Z"/><path d="M-12 31V5H12V31"/></g></g>
 <g transform="translate(1210 626)"><rect width="387" height="190" rx="15" fill="url(#card)" stroke="#287d4a"/><path d="M22 2H365" stroke="#31ff88" stroke-width="4" filter="url(#glow)"/><text x="22" y="33" fill="#75b58d" font-family="monospace" font-size="12" letter-spacing="3">LEADERSHIP &amp; INNOVATION</text><text x="22" y="66" fill="#f0fff5" font-size="24" font-weight="700">VIRTUONIX</text><path d="M22 82H244" stroke="#1d7445"/><g fill="#e0f8e8" font-size="19"><text x="22" y="113">• AR / VR and gaming community</text><text x="22" y="144">• Joint Secretary</text><text x="22" y="175">• Events and creative tech</text></g><g transform="translate(322 104)" fill="none" stroke="#2cff85" stroke-width="2"><path d="M0 -38L10 -10L38 0L10 10L0 38L-10 10L-38 0L-10 -10Z"/><circle r="8" fill="#0a5b2b"/></g></g>
 </g>
-<!-- one-way signal particles: dots travel from project nodes toward the central network -->
-<g fill="#baffd2" filter="url(#glow)">
- <circle r="4"><animateMotion dur="3.8s" repeatCount="indefinite" path="M438 292 C500 292 500 345 548 345 S580 365 590 386"/></circle>
- <circle r="4"><animateMotion dur="3.8s" begin="-1.2s" repeatCount="indefinite" path="M438 292 C500 292 500 345 548 345 S580 365 590 386"/></circle>
- <circle r="4"><animateMotion dur="4.2s" repeatCount="indefinite" path="M438 507 C500 507 510 516 548 516 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4.2s" begin="-1.4s" repeatCount="indefinite" path="M438 507 C500 507 510 516 548 516 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4s" repeatCount="indefinite" path="M438 721 C500 721 502 664 548 664 S580 641 590 620"/></circle>
- <circle r="4"><animateMotion dur="4s" begin="-1.3s" repeatCount="indefinite" path="M438 721 C500 721 502 664 548 664 S580 641 590 620"/></circle>
- <circle r="4"><animateMotion dur="3.8s" repeatCount="indefinite" path="M1210 292 C1148 292 1148 345 1100 345 S1068 365 1058 386 C1008 431 925 480 824 507"/></circle>
- <circle r="4"><animateMotion dur="3.8s" begin="-1.1s" repeatCount="indefinite" path="M1210 292 C1148 292 1148 345 1100 345 S1068 365 1058 386 C1008 431 925 480 824 507"/></circle>
- <circle r="4"><animateMotion dur="4.2s" repeatCount="indefinite" path="M1210 507 C1148 507 1138 516 1100 516 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4.2s" begin="-1.5s" repeatCount="indefinite" path="M1210 507 C1148 507 1138 516 1100 516 L824 507"/></circle>
- <circle r="4"><animateMotion dur="4s" repeatCount="indefinite" path="M1210 721 C1148 721 1146 664 1100 664 S1068 641 1058 620"/></circle>
- <circle r="4"><animateMotion dur="4s" begin="-1.2s" repeatCount="indefinite" path="M1210 721 C1148 721 1146 664 1100 664 S1068 641 1058 620"/></circle>
+<!-- stationary dotted routes connect every project panel to the neural core -->
+<g fill="none" stroke="#39ed86" stroke-width="2.2" stroke-opacity=".62" stroke-dasharray="2 9" stroke-linecap="round" filter="url(#glow)">
+ <path d="M438 292 C500 292 500 345 548 345 S580 365 590 386 C650 420 740 470 824 507"/>
+ <path d="M438 507 C500 507 510 516 548 516 C640 516 735 511 824 507"/>
+ <path d="M438 721 C500 721 502 664 548 664 S580 641 590 620 C650 590 740 540 824 507"/>
+ <path d="M1210 292 C1148 292 1148 345 1100 345 S1068 365 1058 386 C998 420 908 470 824 507"/>
+ <path d="M1210 507 C1148 507 1138 516 1100 516 C1008 516 913 511 824 507"/>
+ <path d="M1210 721 C1148 721 1146 664 1100 664 S1068 641 1058 620 C998 590 908 540 824 507"/>
 </g>
 <!-- central network: wires first, every node is above the wires -->
 <g transform="translate(824 507)">
@@ -55,6 +49,21 @@
 <circle r="54" fill="url(#core)" opacity=".9"></circle><circle r="25" fill="#063b20" stroke="#4bff99" stroke-width="3" filter="url(#glow)"></circle><circle r="9" fill="#eafff1"/><circle r="42" fill="none" stroke="#55ffa0" stroke-width="2"></circle>
 <g fill="#7fc69c" font-family="monospace" font-size="12" letter-spacing="2"><text x="-255" y="207">INPUT</text><text x="-62" y="225">HIDDEN LAYERS</text><text x="202" y="207">OUTPUT</text></g>
 </g>
+<!-- project signal particles travel on the dotted routes and land at the exact core centre -->
+<g fill="#effff4" filter="url(#glow)">
+ <circle r="4"><animateMotion dur="4.1s" repeatCount="indefinite" path="M438 292 C500 292 500 345 548 345 S580 365 590 386 C650 420 740 470 824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.1s" begin="-1.1s" repeatCount="indefinite" path="M438 292 C500 292 500 345 548 345 S580 365 590 386 C650 420 740 470 824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.4s" repeatCount="indefinite" path="M438 507 C500 507 510 516 548 516 C640 516 735 511 824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.4s" begin="-1.4s" repeatCount="indefinite" path="M438 507 C500 507 510 516 548 516 C640 516 735 511 824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.2s" repeatCount="indefinite" path="M438 721 C500 721 502 664 548 664 S580 641 590 620 C650 590 740 540 824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.2s" begin="-1.2s" repeatCount="indefinite" path="M438 721 C500 721 502 664 548 664 S580 641 590 620 C650 590 740 540 824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.1s" repeatCount="indefinite" path="M1210 292 C1148 292 1148 345 1100 345 S1068 365 1058 386 C998 420 908 470 824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.1s" begin="-1.3s" repeatCount="indefinite" path="M1210 292 C1148 292 1148 345 1100 345 S1068 365 1058 386 C998 420 908 470 824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.4s" repeatCount="indefinite" path="M1210 507 C1148 507 1138 516 1100 516 C1008 516 913 511 824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.4s" begin="-1.5s" repeatCount="indefinite" path="M1210 507 C1148 507 1138 516 1100 516 C1008 516 913 511 824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.2s" repeatCount="indefinite" path="M1210 721 C1148 721 1146 664 1100 664 S1068 641 1058 620 C998 590 908 540 824 507"/></circle>
+ <circle r="4"><animateMotion dur="4.2s" begin="-1.2s" repeatCount="indefinite" path="M1210 721 C1148 721 1146 664 1100 664 S1068 641 1058 620 C998 590 908 540 824 507"/></circle>
+</g>
 <g font-family="monospace" fill="#79b993" font-size="12" letter-spacing="3"><text x="55" y="886">● MODEL TRAINING</text><text x="1592" y="886" text-anchor="end">LOSS DOWN / ACCURACY UP</text></g>
-<rect x="630" y="886" width="388" height="7" rx="4" fill="#063b20" stroke="#176a3a"/><rect x="630" y="886" width="74" height="7" rx="4" fill="#25ff86" filter="url(#glow)"></rect>
+<rect x="630" y="886" width="388" height="7" rx="4" fill="#063b20" stroke="#176a3a"/><rect x="630" y="886" width="74" height="7" rx="4" fill="#25ff86" filter="url(#glow)"><animate attributeName="x" values="630;944;630" dur="3.2s" repeatCount="indefinite"/></rect>
 </svg>
